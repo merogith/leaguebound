@@ -35,7 +35,7 @@ if(entryPath){const response=await fetch(new URL(entryPath,url));report.servedEn
 const buildInfo=await fetch(new URL('build-info.json',url)).then(response=>response.ok?response.json():undefined);
 report.engineRevision=buildInfo?.engineRevision||null;
 report.sourceEngineRevision=JSON.parse(readFileSync('src/content/engine-revision.json','utf8')).engineHash;
-report.servedBuild=buildInfo?{version:buildInfo.version,entryMatchesManifest:buildInfo.files[entryPath?.replace(/^\//,'')]===report.servedEntry?.sha256}:undefined;
+report.servedBuild=buildInfo?{version:buildInfo.version,entryMatchesManifest:buildInfo.files[entryPath?.replace(/^\.?\//,'')]===report.servedEntry?.sha256}:undefined;
 
 async function open(page){
  await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
