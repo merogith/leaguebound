@@ -1,0 +1,749 @@
+{
+  "version": "0.4.0-design",
+  "statsPolicy": "v0.3-pinned-modern",
+  "learnsetEligibilityVersionGroup": "omega-ruby-alpha-sapphire",
+  "allowRetentionThroughFamilyEvolution": true,
+  "historicalBattleRulesSupported": false,
+  "presets": [
+    {
+      "id": "leaguebound-lab",
+      "families": [
+        "bulbasaur",
+        "charmander",
+        "squirtle",
+        "pikachu",
+        "oddish",
+        "poliwag",
+        "vulpix",
+        "magnemite",
+        "geodude",
+        "machop",
+        "eevee",
+        "snorlax"
+      ],
+      "formOverrides": {},
+      "mega": true,
+      "tera": false
+    },
+    {
+      "id": "kanto-modern",
+      "families": [
+        "bulbasaur",
+        "charmander",
+        "squirtle",
+        "pikachu",
+        "oddish",
+        "poliwag",
+        "vulpix",
+        "magnemite",
+        "geodude",
+        "machop",
+        "eevee",
+        "snorlax"
+      ],
+      "formOverrides": {
+        "magnemite.rank3": "magneton"
+      },
+      "mega": false,
+      "tera": false
+    }
+  ],
+  "optionalSignatureOverrides": {
+    "vulpix": "sunny-day",
+    "ninetales": "sunny-day",
+    "poliwag": "rain-dance",
+    "poliwhirl": "rain-dance",
+    "poliwrath": "rain-dance"
+  },
+  "eligibilityEvidence": [
+    {
+      "species": "bulbasaur",
+      "level": 35,
+      "move": "vine-whip",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "bulbasaur"
+    },
+    {
+      "species": "bulbasaur",
+      "level": 35,
+      "move": "leech-seed",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "bulbasaur"
+    },
+    {
+      "species": "ivysaur",
+      "level": 50,
+      "move": "vine-whip",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "ivysaur"
+    },
+    {
+      "species": "ivysaur",
+      "level": 50,
+      "move": "leech-seed",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "ivysaur"
+    },
+    {
+      "species": "venusaur",
+      "level": 65,
+      "move": "vine-whip",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "venusaur"
+    },
+    {
+      "species": "venusaur",
+      "level": 65,
+      "move": "leech-seed",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "venusaur"
+    },
+    {
+      "species": "charmander",
+      "level": 35,
+      "move": "ember",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charmander"
+    },
+    {
+      "species": "charmander",
+      "level": 35,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charmander"
+    },
+    {
+      "species": "charmeleon",
+      "level": 50,
+      "move": "ember",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charmeleon"
+    },
+    {
+      "species": "charmeleon",
+      "level": 50,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charmeleon"
+    },
+    {
+      "species": "charizard",
+      "level": 65,
+      "move": "ember",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charizard"
+    },
+    {
+      "species": "charizard",
+      "level": 65,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charizard"
+    },
+    {
+      "species": "squirtle",
+      "level": 35,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "squirtle"
+    },
+    {
+      "species": "squirtle",
+      "level": 35,
+      "move": "water-pulse",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "squirtle"
+    },
+    {
+      "species": "wartortle",
+      "level": 50,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "wartortle"
+    },
+    {
+      "species": "wartortle",
+      "level": 50,
+      "move": "water-pulse",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "wartortle"
+    },
+    {
+      "species": "blastoise",
+      "level": 65,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "blastoise"
+    },
+    {
+      "species": "blastoise",
+      "level": 65,
+      "move": "hydro-pump",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "blastoise"
+    },
+    {
+      "species": "pikachu",
+      "level": 35,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "pikachu"
+    },
+    {
+      "species": "pikachu",
+      "level": 35,
+      "move": "thunderbolt",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "pikachu"
+    },
+    {
+      "species": "raichu",
+      "level": 50,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "raichu"
+    },
+    {
+      "species": "raichu",
+      "level": 50,
+      "move": "thunderbolt",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "raichu"
+    },
+    {
+      "species": "raichu",
+      "level": 65,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "raichu"
+    },
+    {
+      "species": "raichu",
+      "level": 65,
+      "move": "thunderbolt",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "raichu"
+    },
+    {
+      "species": "oddish",
+      "level": 35,
+      "move": "absorb",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "oddish"
+    },
+    {
+      "species": "oddish",
+      "level": 35,
+      "move": "mega-drain",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "oddish"
+    },
+    {
+      "species": "gloom",
+      "level": 50,
+      "move": "absorb",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "gloom"
+    },
+    {
+      "species": "gloom",
+      "level": 50,
+      "move": "mega-drain",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "gloom"
+    },
+    {
+      "species": "vileplume",
+      "level": 65,
+      "move": "absorb",
+      "eligible": true,
+      "via": "retained-through-evolution",
+      "evidenceSpecies": "oddish"
+    },
+    {
+      "species": "vileplume",
+      "level": 65,
+      "move": "mega-drain",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vileplume"
+    },
+    {
+      "species": "poliwag",
+      "level": 35,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "poliwag"
+    },
+    {
+      "species": "poliwag",
+      "level": 35,
+      "move": "bubble-beam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "poliwag"
+    },
+    {
+      "species": "poliwhirl",
+      "level": 50,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "poliwhirl"
+    },
+    {
+      "species": "poliwhirl",
+      "level": 50,
+      "move": "bubble-beam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "poliwhirl"
+    },
+    {
+      "species": "poliwrath",
+      "level": 65,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "retained-through-evolution",
+      "evidenceSpecies": "poliwag"
+    },
+    {
+      "species": "poliwrath",
+      "level": 65,
+      "move": "bubble-beam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "poliwrath"
+    },
+    {
+      "species": "vulpix",
+      "level": 35,
+      "move": "ember",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vulpix"
+    },
+    {
+      "species": "vulpix",
+      "level": 35,
+      "move": "will-o-wisp",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vulpix"
+    },
+    {
+      "species": "ninetales",
+      "level": 50,
+      "move": "ember",
+      "eligible": true,
+      "via": "retained-through-evolution",
+      "evidenceSpecies": "vulpix"
+    },
+    {
+      "species": "ninetales",
+      "level": 50,
+      "move": "will-o-wisp",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "ninetales"
+    },
+    {
+      "species": "ninetales",
+      "level": 65,
+      "move": "ember",
+      "eligible": true,
+      "via": "retained-through-evolution",
+      "evidenceSpecies": "vulpix"
+    },
+    {
+      "species": "ninetales",
+      "level": 65,
+      "move": "will-o-wisp",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "ninetales"
+    },
+    {
+      "species": "magnemite",
+      "level": 35,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magnemite"
+    },
+    {
+      "species": "magnemite",
+      "level": 35,
+      "move": "discharge",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magnemite"
+    },
+    {
+      "species": "magneton",
+      "level": 50,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magneton"
+    },
+    {
+      "species": "magneton",
+      "level": 50,
+      "move": "discharge",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magneton"
+    },
+    {
+      "species": "magnezone",
+      "level": 65,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magnezone"
+    },
+    {
+      "species": "magnezone",
+      "level": 65,
+      "move": "discharge",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "magnezone"
+    },
+    {
+      "species": "geodude",
+      "level": 35,
+      "move": "rock-throw",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "geodude"
+    },
+    {
+      "species": "geodude",
+      "level": 35,
+      "move": "rock-slide",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "geodude"
+    },
+    {
+      "species": "graveler",
+      "level": 50,
+      "move": "rock-throw",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "graveler"
+    },
+    {
+      "species": "graveler",
+      "level": 50,
+      "move": "rock-slide",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "graveler"
+    },
+    {
+      "species": "golem",
+      "level": 65,
+      "move": "rock-throw",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "golem"
+    },
+    {
+      "species": "golem",
+      "level": 65,
+      "move": "rock-slide",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "golem"
+    },
+    {
+      "species": "machop",
+      "level": 35,
+      "move": "rock-smash",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machop"
+    },
+    {
+      "species": "machop",
+      "level": 35,
+      "move": "brick-break",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machop"
+    },
+    {
+      "species": "machoke",
+      "level": 50,
+      "move": "rock-smash",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machoke"
+    },
+    {
+      "species": "machoke",
+      "level": 50,
+      "move": "brick-break",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machoke"
+    },
+    {
+      "species": "machamp",
+      "level": 65,
+      "move": "rock-smash",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machamp"
+    },
+    {
+      "species": "machamp",
+      "level": 65,
+      "move": "brick-break",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "machamp"
+    },
+    {
+      "species": "eevee",
+      "level": 35,
+      "move": "quick-attack",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "eevee"
+    },
+    {
+      "species": "eevee",
+      "level": 35,
+      "move": "swift",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "eevee"
+    },
+    {
+      "species": "flareon",
+      "level": 50,
+      "move": "fire-fang",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 50,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 65,
+      "move": "fire-fang",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 65,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "snorlax",
+      "level": 35,
+      "move": "tackle",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "snorlax",
+      "level": 35,
+      "move": "body-slam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "snorlax",
+      "level": 50,
+      "move": "tackle",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "snorlax",
+      "level": 50,
+      "move": "body-slam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "snorlax",
+      "level": 65,
+      "move": "tackle",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "snorlax",
+      "level": 65,
+      "move": "body-slam",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "snorlax"
+    },
+    {
+      "species": "flareon",
+      "level": 50,
+      "move": "fire-fang",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 50,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 65,
+      "move": "fire-fang",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "flareon",
+      "level": 65,
+      "move": "flamethrower",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "flareon"
+    },
+    {
+      "species": "vaporeon",
+      "level": 50,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vaporeon"
+    },
+    {
+      "species": "vaporeon",
+      "level": 50,
+      "move": "water-pulse",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vaporeon"
+    },
+    {
+      "species": "vaporeon",
+      "level": 65,
+      "move": "water-gun",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vaporeon"
+    },
+    {
+      "species": "vaporeon",
+      "level": 65,
+      "move": "water-pulse",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "vaporeon"
+    },
+    {
+      "species": "jolteon",
+      "level": 50,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "jolteon"
+    },
+    {
+      "species": "jolteon",
+      "level": 50,
+      "move": "discharge",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "jolteon"
+    },
+    {
+      "species": "jolteon",
+      "level": 65,
+      "move": "thunder-shock",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "jolteon"
+    },
+    {
+      "species": "jolteon",
+      "level": 65,
+      "move": "discharge",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "jolteon"
+    },
+    {
+      "species": "charizard-mega-x",
+      "level": 65,
+      "move": "dragon-claw",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charizard-mega-x"
+    },
+    {
+      "species": "charizard-mega-x",
+      "level": 65,
+      "move": "flare-blitz",
+      "eligible": true,
+      "via": "direct",
+      "evidenceSpecies": "charizard-mega-x"
+    }
+  ],
+  "assetPolicy": "candidate coverage is not production approval"
+}

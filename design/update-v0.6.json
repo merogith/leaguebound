@@ -1,0 +1,2626 @@
+{
+  "id": "leaguebound-national-update",
+  "revision": 2,
+  "date": "2026-10-24",
+  "status": "design-only-not-implemented-or-balanced",
+  "controllingDocument": "docs/23-major-update-design-lock.md",
+  "strategyReview": {
+    "date": "2026-12-19",
+    "delivery": "docs/37-strategy-and-combat.md",
+    "evidence": "design/strategy-2026-12-19/cards.json",
+    "scope": "expanded targeting, exact kit options, ability adapters, tactical advice, preparation controls and interest-aware bots",
+    "status": "alpha-diagnostics-release-gates-open"
+  },
+  "playerExperienceReview": {
+    "proposal": "docs/35-player-experience-plan.md",
+    "diagnostics": "design/player-experience-evidence-2026-12-18.json",
+    "delivery": "docs/36-player-experience-delivery.md",
+    "contentEvidence": "design/experience-2026-12-19/content-evidence.json",
+    "botExperiments": "design/experience-2026-12-19/diagnostics.json",
+    "status": "partial-alpha-delivery-with-open-release-gates"
+  },
+  "nationalSpeciesTarget": 1025,
+  "standardFamilyTarget": 64,
+  "userClarification": "Hidden Abilities; add escalating neutral monster encounter battles. Secrets optional.",
+  "evidenceRevision": "2bf639e5572812a67d2b94903fdcb9d095f5aeb2",
+  "standardFamilies": [
+    {
+      "recruit": "bulbasaur",
+      "speciesId": 1,
+      "evolutionChainId": 1,
+      "group": "demo"
+    },
+    {
+      "recruit": "charmander",
+      "speciesId": 4,
+      "evolutionChainId": 2,
+      "group": "demo"
+    },
+    {
+      "recruit": "squirtle",
+      "speciesId": 7,
+      "evolutionChainId": 3,
+      "group": "demo"
+    },
+    {
+      "recruit": "pikachu",
+      "speciesId": 25,
+      "evolutionChainId": 10,
+      "group": "demo"
+    },
+    {
+      "recruit": "oddish",
+      "speciesId": 43,
+      "evolutionChainId": 18,
+      "group": "demo"
+    },
+    {
+      "recruit": "poliwag",
+      "speciesId": 60,
+      "evolutionChainId": 26,
+      "group": "demo"
+    },
+    {
+      "recruit": "vulpix",
+      "speciesId": 37,
+      "evolutionChainId": 15,
+      "group": "demo"
+    },
+    {
+      "recruit": "magnemite",
+      "speciesId": 81,
+      "evolutionChainId": 34,
+      "group": "demo"
+    },
+    {
+      "recruit": "geodude",
+      "speciesId": 74,
+      "evolutionChainId": 31,
+      "group": "demo"
+    },
+    {
+      "recruit": "machop",
+      "speciesId": 66,
+      "evolutionChainId": 28,
+      "group": "demo"
+    },
+    {
+      "recruit": "eevee",
+      "speciesId": 133,
+      "evolutionChainId": 67,
+      "group": "demo"
+    },
+    {
+      "recruit": "snorlax",
+      "speciesId": 143,
+      "evolutionChainId": 72,
+      "group": "demo"
+    },
+    {
+      "recruit": "omanyte",
+      "speciesId": 138,
+      "evolutionChainId": 69,
+      "group": "fossil"
+    },
+    {
+      "recruit": "kabuto",
+      "speciesId": 140,
+      "evolutionChainId": 70,
+      "group": "fossil"
+    },
+    {
+      "recruit": "aerodactyl",
+      "speciesId": 142,
+      "evolutionChainId": 71,
+      "group": "fossil"
+    },
+    {
+      "recruit": "lileep",
+      "speciesId": 345,
+      "evolutionChainId": 176,
+      "group": "fossil"
+    },
+    {
+      "recruit": "anorith",
+      "speciesId": 347,
+      "evolutionChainId": 177,
+      "group": "fossil"
+    },
+    {
+      "recruit": "cranidos",
+      "speciesId": 408,
+      "evolutionChainId": 211,
+      "group": "fossil"
+    },
+    {
+      "recruit": "shieldon",
+      "speciesId": 410,
+      "evolutionChainId": 212,
+      "group": "fossil"
+    },
+    {
+      "recruit": "tyrunt",
+      "speciesId": 696,
+      "evolutionChainId": 357,
+      "group": "fossil"
+    },
+    {
+      "recruit": "jigglypuff",
+      "speciesId": 39,
+      "evolutionChainId": 16,
+      "group": "sound"
+    },
+    {
+      "recruit": "whismur",
+      "speciesId": 293,
+      "evolutionChainId": 145,
+      "group": "sound"
+    },
+    {
+      "recruit": "chingling",
+      "speciesId": 433,
+      "evolutionChainId": 184,
+      "group": "sound"
+    },
+    {
+      "recruit": "chatot",
+      "speciesId": 441,
+      "evolutionChainId": 228,
+      "group": "sound"
+    },
+    {
+      "recruit": "toxel",
+      "speciesId": 848,
+      "evolutionChainId": 446,
+      "group": "sound"
+    },
+    {
+      "recruit": "porygon",
+      "speciesId": 137,
+      "evolutionChainId": 68,
+      "group": "additional_artificial"
+    },
+    {
+      "recruit": "baltoy",
+      "speciesId": 343,
+      "evolutionChainId": 175,
+      "group": "additional_artificial"
+    },
+    {
+      "recruit": "beldum",
+      "speciesId": 374,
+      "evolutionChainId": 192,
+      "group": "additional_artificial"
+    },
+    {
+      "recruit": "golett",
+      "speciesId": 622,
+      "evolutionChainId": 316,
+      "group": "additional_artificial"
+    },
+    {
+      "recruit": "gastly",
+      "speciesId": 92,
+      "evolutionChainId": 40,
+      "group": "ghost"
+    },
+    {
+      "recruit": "litwick",
+      "speciesId": 607,
+      "evolutionChainId": 308,
+      "group": "ghost"
+    },
+    {
+      "recruit": "honedge",
+      "speciesId": 679,
+      "evolutionChainId": 349,
+      "group": "ghost"
+    },
+    {
+      "recruit": "dreepy",
+      "speciesId": 885,
+      "evolutionChainId": 466,
+      "group": "ghost"
+    },
+    {
+      "recruit": "swinub",
+      "speciesId": 220,
+      "evolutionChainId": 112,
+      "group": "ice"
+    },
+    {
+      "recruit": "snorunt",
+      "speciesId": 361,
+      "evolutionChainId": 186,
+      "group": "ice"
+    },
+    {
+      "recruit": "snover",
+      "speciesId": 459,
+      "evolutionChainId": 239,
+      "group": "ice"
+    },
+    {
+      "recruit": "lapras",
+      "speciesId": 131,
+      "evolutionChainId": 65,
+      "group": "ice"
+    },
+    {
+      "recruit": "murkrow",
+      "speciesId": 198,
+      "evolutionChainId": 97,
+      "group": "dark"
+    },
+    {
+      "recruit": "houndour",
+      "speciesId": 228,
+      "evolutionChainId": 118,
+      "group": "dark"
+    },
+    {
+      "recruit": "zorua",
+      "speciesId": 570,
+      "evolutionChainId": 291,
+      "group": "dark"
+    },
+    {
+      "recruit": "pawniard",
+      "speciesId": 624,
+      "evolutionChainId": 317,
+      "group": "dark"
+    },
+    {
+      "recruit": "abra",
+      "speciesId": 63,
+      "evolutionChainId": 27,
+      "group": "psychic"
+    },
+    {
+      "recruit": "ralts",
+      "speciesId": 280,
+      "evolutionChainId": 140,
+      "group": "psychic"
+    },
+    {
+      "recruit": "slowpoke",
+      "speciesId": 79,
+      "evolutionChainId": 33,
+      "group": "psychic"
+    },
+    {
+      "recruit": "dratini",
+      "speciesId": 147,
+      "evolutionChainId": 76,
+      "group": "dragon"
+    },
+    {
+      "recruit": "trapinch",
+      "speciesId": 328,
+      "evolutionChainId": 166,
+      "group": "dragon"
+    },
+    {
+      "recruit": "goomy",
+      "speciesId": 704,
+      "evolutionChainId": 362,
+      "group": "dragon"
+    },
+    {
+      "recruit": "caterpie",
+      "speciesId": 10,
+      "evolutionChainId": 4,
+      "group": "bug"
+    },
+    {
+      "recruit": "scyther",
+      "speciesId": 123,
+      "evolutionChainId": 58,
+      "group": "bug"
+    },
+    {
+      "recruit": "joltik",
+      "speciesId": 595,
+      "evolutionChainId": 303,
+      "group": "bug"
+    },
+    {
+      "recruit": "riolu",
+      "speciesId": 447,
+      "evolutionChainId": 232,
+      "group": "fighting"
+    },
+    {
+      "recruit": "croagunk",
+      "speciesId": 453,
+      "evolutionChainId": 235,
+      "group": "fighting"
+    },
+    {
+      "recruit": "togepi",
+      "speciesId": 175,
+      "evolutionChainId": 87,
+      "group": "fairy"
+    },
+    {
+      "recruit": "clefairy",
+      "speciesId": 35,
+      "evolutionChainId": 14,
+      "group": "fairy"
+    },
+    {
+      "recruit": "tinkatink",
+      "speciesId": 957,
+      "evolutionChainId": 501,
+      "group": "coverage"
+    },
+    {
+      "recruit": "pidgey",
+      "speciesId": 16,
+      "evolutionChainId": 6,
+      "group": "coverage"
+    },
+    {
+      "recruit": "sneasel",
+      "speciesId": 215,
+      "evolutionChainId": 109,
+      "group": "coverage"
+    },
+    {
+      "recruit": "shroomish",
+      "speciesId": 285,
+      "evolutionChainId": 142,
+      "group": "coverage"
+    },
+    {
+      "recruit": "yanma",
+      "speciesId": 193,
+      "evolutionChainId": 95,
+      "group": "coverage"
+    },
+    {
+      "recruit": "froakie",
+      "speciesId": 656,
+      "evolutionChainId": 339,
+      "group": "showcase"
+    },
+    {
+      "recruit": "gible",
+      "speciesId": 443,
+      "evolutionChainId": 230,
+      "group": "showcase"
+    },
+    {
+      "recruit": "larvitar",
+      "speciesId": 246,
+      "evolutionChainId": 126,
+      "group": "showcase"
+    },
+    {
+      "recruit": "magikarp",
+      "speciesId": 129,
+      "evolutionChainId": 64,
+      "group": "showcase"
+    },
+    {
+      "recruit": "growlithe",
+      "speciesId": 58,
+      "evolutionChainId": 25,
+      "group": "showcase"
+    }
+  ],
+  "megaShowcase": [
+    "venusaur-mega",
+    "charizard-mega-x",
+    "charizard-mega-y",
+    "blastoise-mega",
+    "gengar-mega",
+    "lucario-mega",
+    "gardevoir-mega",
+    "gyarados-mega",
+    "scizor-mega",
+    "aerodactyl-mega",
+    "tyranitar-mega",
+    "metagross-mega",
+    "garchomp-mega"
+  ],
+  "restrictedShowcase": [
+    "articuno",
+    "zapdos",
+    "moltres",
+    "mewtwo",
+    "mew",
+    "lugia",
+    "ho-oh",
+    "kyogre",
+    "groudon",
+    "rayquaza"
+  ],
+  "genericZMoves": [
+    {
+      "id": 622,
+      "name": "breakneck-blitz--physical",
+      "type": "normal",
+      "categoryId": 2
+    },
+    {
+      "id": 623,
+      "name": "breakneck-blitz--special",
+      "type": "normal",
+      "categoryId": 3
+    },
+    {
+      "id": 624,
+      "name": "all-out-pummeling--physical",
+      "type": "fighting",
+      "categoryId": 2
+    },
+    {
+      "id": 625,
+      "name": "all-out-pummeling--special",
+      "type": "fighting",
+      "categoryId": 3
+    },
+    {
+      "id": 626,
+      "name": "supersonic-skystrike--physical",
+      "type": "flying",
+      "categoryId": 2
+    },
+    {
+      "id": 627,
+      "name": "supersonic-skystrike--special",
+      "type": "flying",
+      "categoryId": 3
+    },
+    {
+      "id": 628,
+      "name": "acid-downpour--physical",
+      "type": "poison",
+      "categoryId": 2
+    },
+    {
+      "id": 629,
+      "name": "acid-downpour--special",
+      "type": "poison",
+      "categoryId": 3
+    },
+    {
+      "id": 630,
+      "name": "tectonic-rage--physical",
+      "type": "ground",
+      "categoryId": 2
+    },
+    {
+      "id": 631,
+      "name": "tectonic-rage--special",
+      "type": "ground",
+      "categoryId": 3
+    },
+    {
+      "id": 632,
+      "name": "continental-crush--physical",
+      "type": "rock",
+      "categoryId": 2
+    },
+    {
+      "id": 633,
+      "name": "continental-crush--special",
+      "type": "rock",
+      "categoryId": 3
+    },
+    {
+      "id": 634,
+      "name": "savage-spin-out--physical",
+      "type": "bug",
+      "categoryId": 2
+    },
+    {
+      "id": 635,
+      "name": "savage-spin-out--special",
+      "type": "bug",
+      "categoryId": 3
+    },
+    {
+      "id": 636,
+      "name": "never-ending-nightmare--physical",
+      "type": "ghost",
+      "categoryId": 2
+    },
+    {
+      "id": 637,
+      "name": "never-ending-nightmare--special",
+      "type": "ghost",
+      "categoryId": 3
+    },
+    {
+      "id": 638,
+      "name": "corkscrew-crash--physical",
+      "type": "steel",
+      "categoryId": 2
+    },
+    {
+      "id": 639,
+      "name": "corkscrew-crash--special",
+      "type": "steel",
+      "categoryId": 3
+    },
+    {
+      "id": 640,
+      "name": "inferno-overdrive--physical",
+      "type": "fire",
+      "categoryId": 2
+    },
+    {
+      "id": 641,
+      "name": "inferno-overdrive--special",
+      "type": "fire",
+      "categoryId": 3
+    },
+    {
+      "id": 642,
+      "name": "hydro-vortex--physical",
+      "type": "water",
+      "categoryId": 2
+    },
+    {
+      "id": 643,
+      "name": "hydro-vortex--special",
+      "type": "water",
+      "categoryId": 3
+    },
+    {
+      "id": 644,
+      "name": "bloom-doom--physical",
+      "type": "grass",
+      "categoryId": 2
+    },
+    {
+      "id": 645,
+      "name": "bloom-doom--special",
+      "type": "grass",
+      "categoryId": 3
+    },
+    {
+      "id": 646,
+      "name": "gigavolt-havoc--physical",
+      "type": "electric",
+      "categoryId": 2
+    },
+    {
+      "id": 647,
+      "name": "gigavolt-havoc--special",
+      "type": "electric",
+      "categoryId": 3
+    },
+    {
+      "id": 648,
+      "name": "shattered-psyche--physical",
+      "type": "psychic",
+      "categoryId": 2
+    },
+    {
+      "id": 649,
+      "name": "shattered-psyche--special",
+      "type": "psychic",
+      "categoryId": 3
+    },
+    {
+      "id": 650,
+      "name": "subzero-slammer--physical",
+      "type": "ice",
+      "categoryId": 2
+    },
+    {
+      "id": 651,
+      "name": "subzero-slammer--special",
+      "type": "ice",
+      "categoryId": 3
+    },
+    {
+      "id": 652,
+      "name": "devastating-drake--physical",
+      "type": "dragon",
+      "categoryId": 2
+    },
+    {
+      "id": 653,
+      "name": "devastating-drake--special",
+      "type": "dragon",
+      "categoryId": 3
+    },
+    {
+      "id": 654,
+      "name": "black-hole-eclipse--physical",
+      "type": "dark",
+      "categoryId": 2
+    },
+    {
+      "id": 655,
+      "name": "black-hole-eclipse--special",
+      "type": "dark",
+      "categoryId": 3
+    },
+    {
+      "id": 656,
+      "name": "twinkle-tackle--physical",
+      "type": "fairy",
+      "categoryId": 2
+    },
+    {
+      "id": 657,
+      "name": "twinkle-tackle--special",
+      "type": "fairy",
+      "categoryId": 3
+    }
+  ],
+  "hiddenExamples": [
+    {
+      "pokemon_id": "3",
+      "form": "venusaur",
+      "species_id": "3",
+      "ability_id": "34",
+      "hidden_ability": "chlorophyll",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "6",
+      "form": "charizard",
+      "species_id": "6",
+      "ability_id": "94",
+      "hidden_ability": "solar-power",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "9",
+      "form": "blastoise",
+      "species_id": "9",
+      "ability_id": "44",
+      "hidden_ability": "rain-dish",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "25",
+      "form": "pikachu",
+      "species_id": "25",
+      "ability_id": "31",
+      "hidden_ability": "lightning-rod",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "130",
+      "form": "gyarados",
+      "species_id": "130",
+      "ability_id": "153",
+      "hidden_ability": "moxie",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "149",
+      "form": "dragonite",
+      "species_id": "149",
+      "ability_id": "136",
+      "hidden_ability": "multiscale",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "249",
+      "form": "lugia",
+      "species_id": "249",
+      "ability_id": "136",
+      "hidden_ability": "multiscale",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "445",
+      "form": "garchomp",
+      "species_id": "445",
+      "ability_id": "24",
+      "hidden_ability": "rough-skin",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    },
+    {
+      "pokemon_id": "658",
+      "form": "greninja",
+      "species_id": "658",
+      "ability_id": "168",
+      "hidden_ability": "protean",
+      "priority_example": "true",
+      "effect_status": "requires-versioned-adapter-and-runtime-test",
+      "evidence": "canonical/pokemon_abilities.csv"
+    }
+  ],
+  "powerContract": {
+    "paths": [
+      "none",
+      "mega",
+      "tera",
+      "z"
+    ],
+    "maximumSelectedPerSide": 1,
+    "leagueUnlockAfterRound": 10,
+    "lockSeconds": 5,
+    "ordinaryHeldItemSlots": 1,
+    "zPowerMultiplier": 1.6,
+    "zPowerMin": 120,
+    "zPowerMax": 200,
+    "zEnergy": 100,
+    "zSpendAt": "cast-start-even-if-interrupted",
+    "source": "original-League-adaptation"
+  },
+  "combatPacingContract": {
+    "revision": "2026-10-27",
+    "standardOvertimeTick": 500,
+    "standardTimeoutTick": 1100,
+    "automaticPlaybackRate": 4,
+    "directDamageMultiplier": "1.5 * 1.12 ** floor((tick-500)/20) in overtime",
+    "healingMultiplier": "max(0.1, 0.5 * 0.9 ** floor((tick-500)/20)) in overtime",
+    "classicTimeoutTick": 700,
+    "immunityBypass": false,
+    "arbitraryHpTiebreak": false
+  },
+  "combatPreparationContract": {
+    "ruleset": "expansion-lab",
+    "currentFight": "immutable input snapshot",
+    "allowedDuringCombat": [
+      "buy",
+      "reroll",
+      "xp",
+      "lock",
+      "place",
+      "sell",
+      "equip",
+      "claim-item",
+      "branch",
+      "signature",
+      "ability"
+    ],
+    "formationAndEquipment": "next battle only",
+    "power": "committed until preparation",
+    "reserveSlots": 8,
+    "reload": "replay original fight; preserve current shop and next-round team"
+  },
+  "onlineRoadmap": "Bot matches with shared stock now; live multiplayer is a separate future milestone requested 27 October 2026.",
+  "encounters": [
+    {
+      "round": 1,
+      "id": "wild-practice",
+      "units": [
+        {
+          "species": "poliwag",
+          "level": 25,
+          "tile": "D3"
+        }
+      ],
+      "lossHp": 0,
+      "rewards": [
+        "catch-tier-1"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    },
+    {
+      "round": 5,
+      "id": "quarry",
+      "units": [
+        {
+          "species": "geodude",
+          "level": 35,
+          "tile": "C4"
+        },
+        {
+          "species": "geodude",
+          "level": 35,
+          "tile": "F4"
+        },
+        {
+          "species": "machop",
+          "level": 35,
+          "tile": "D3"
+        }
+      ],
+      "lossHp": 2,
+      "rewards": [
+        "item",
+        "trainer"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    },
+    {
+      "round": 10,
+      "id": "fossil-site",
+      "units": [
+        {
+          "species": "omanyte",
+          "level": 45,
+          "tile": "C4"
+        },
+        {
+          "species": "kabuto",
+          "level": 45,
+          "tile": "F4"
+        },
+        {
+          "species": "aerodactyl",
+          "level": 45,
+          "tile": "D3"
+        }
+      ],
+      "lossHp": 2,
+      "rewards": [
+        "catch-tier-2",
+        "item",
+        "power-unlock"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    },
+    {
+      "round": 15,
+      "id": "rocket-challenge",
+      "units": [
+        {
+          "species": "arbok",
+          "level": 50,
+          "tile": "C4"
+        },
+        {
+          "species": "weezing",
+          "level": 50,
+          "tile": "F4"
+        },
+        {
+          "species": "meowth",
+          "level": 50,
+          "tile": "D3"
+        },
+        {
+          "species": "wobbuffet",
+          "level": 45,
+          "tile": "E4"
+        }
+      ],
+      "lossHp": 3,
+      "rewards": [
+        "item"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    },
+    {
+      "round": 20,
+      "id": "legendary-birds",
+      "units": [
+        {
+          "species": "articuno",
+          "level": 55,
+          "tile": "C3"
+        },
+        {
+          "species": "zapdos",
+          "level": 55,
+          "tile": "F3"
+        },
+        {
+          "species": "moltres",
+          "level": 55,
+          "tile": "D4"
+        }
+      ],
+      "lossHp": 4,
+      "rewards": [
+        "restricted-permit",
+        "item"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    },
+    {
+      "round": 25,
+      "id": "dragon-summit",
+      "units": [
+        {
+          "species": "dragonite",
+          "level": 65,
+          "tile": "C3"
+        },
+        {
+          "species": "garchomp",
+          "level": 65,
+          "tile": "F4"
+        },
+        {
+          "species": "tyranitar",
+          "level": 65,
+          "tile": "D4"
+        },
+        {
+          "species": "metagross",
+          "level": 65,
+          "tile": "E3"
+        }
+      ],
+      "lossHp": 5,
+      "rewards": [
+        "item"
+      ],
+      "power": "none",
+      "heldItems": [],
+      "source": "original-League-encounter",
+      "status": "planned-unbalanced"
+    }
+  ],
+  "restrictedContract": {
+    "round": 20,
+    "permitsPerSurvivingSeat": 1,
+    "offerCount": 3,
+    "unitLevel": 50,
+    "maxOwned": 1,
+    "maxDeployed": 1,
+    "merge": false,
+    "megaInStandard": false,
+    "saleGold": 5,
+    "declineGold": 5,
+    "normalPoolTokens": 0,
+    "reofferAfterSale": false
+  },
+  "allianceContracts": [
+    {
+      "id": "normal",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "negative-stage-duration-reduction",
+      "values": [
+        20,
+        35
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "fire",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "damage-percent-per-100-ticks-max-5-stacks",
+      "values": [
+        4,
+        7
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "water",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "energy-per-20-ticks",
+      "values": [
+        1,
+        2
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "grass",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "max-hp-heal-percent-per-100-ticks",
+      "values": [
+        2,
+        4
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "electric",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "starting-energy",
+      "values": [
+        15,
+        30
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "ice",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "special-defense-percent",
+      "values": [
+        10,
+        18
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "fighting",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "direct-physical-damage-reduction-percent",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "poison",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "poison-toxic-residual-percent",
+      "values": [
+        10,
+        20
+      ],
+      "openingEffect": "first-damaging-repeat-hit-attempts-poison-once",
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "ground",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "defenses-percent-after-40-stationary-ticks",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "flying",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "movement-step-ticks",
+      "values": [
+        7,
+        6
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "psychic",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "special-attack-percent",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "bug",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "repeat-damage-percent-near-distinct-bug",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "rock",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "defense-percent",
+      "values": [
+        12,
+        20
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "ghost",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "confusion-stage-duration-percent",
+      "values": [
+        15,
+        25
+      ],
+      "openingEffect": "first-damaging-non-z-signature-hit-drops-sp-def-once",
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "dragon",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "rank3-offenses-percent",
+      "values": [
+        10,
+        18
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "dark",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "critical-chance-percentage-points",
+      "values": [
+        4,
+        8
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "steel",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "opening-shield-percent-120-ticks",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "fairy",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "major-status-duration-reduction-percent",
+      "values": [
+        20,
+        35
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "guardian",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "existing-adjacent-opening-shield-percent",
+      "values": [
+        8,
+        14
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "striker",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "effective-speed-percent",
+      "values": [
+        10,
+        20
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "fossil",
+      "thresholds": [
+        2,
+        4,
+        6
+      ],
+      "primaryEffect": "once-low-hp-shield-percent-120-ticks",
+      "values": [
+        15,
+        25,
+        35
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "sound",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "nearby-energy-pulse",
+      "values": [
+        6,
+        10
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    },
+    {
+      "id": "artificial",
+      "thresholds": [
+        2,
+        4
+      ],
+      "primaryEffect": "equipped-opening-shield-and-offenses-percent",
+      "values": [
+        5,
+        8
+      ],
+      "normativeDetail": "docs/23-major-update-design-lock.md#alliance-contracts-for-the-first-implementation",
+      "status": "planned-unbalanced"
+    }
+  ],
+  "typeCandidateCheck": [
+    {
+      "type": "normal",
+      "candidateCount": 7,
+      "families": [
+        "eevee",
+        "snorlax",
+        "jigglypuff",
+        "whismur",
+        "chatot",
+        "porygon",
+        "pidgey"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "fire",
+      "candidateCount": 6,
+      "families": [
+        "charmander",
+        "vulpix",
+        "eevee",
+        "litwick",
+        "houndour",
+        "growlithe"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "water",
+      "candidateCount": 9,
+      "families": [
+        "squirtle",
+        "poliwag",
+        "eevee",
+        "omanyte",
+        "kabuto",
+        "lapras",
+        "slowpoke",
+        "froakie",
+        "magikarp"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "grass",
+      "candidateCount": 6,
+      "families": [
+        "bulbasaur",
+        "oddish",
+        "eevee",
+        "lileep",
+        "snover",
+        "shroomish"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "electric",
+      "candidateCount": 5,
+      "families": [
+        "pikachu",
+        "magnemite",
+        "eevee",
+        "toxel",
+        "joltik"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "ice",
+      "candidateCount": 6,
+      "families": [
+        "eevee",
+        "swinub",
+        "snorunt",
+        "snover",
+        "lapras",
+        "sneasel"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "fighting",
+      "candidateCount": 7,
+      "families": [
+        "poliwag",
+        "machop",
+        "ralts",
+        "riolu",
+        "croagunk",
+        "sneasel",
+        "shroomish"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "poison",
+      "candidateCount": 6,
+      "families": [
+        "bulbasaur",
+        "oddish",
+        "toxel",
+        "gastly",
+        "croagunk",
+        "sneasel"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "ground",
+      "candidateCount": 7,
+      "families": [
+        "geodude",
+        "baltoy",
+        "golett",
+        "swinub",
+        "trapinch",
+        "gible",
+        "larvitar"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "flying",
+      "candidateCount": 11,
+      "families": [
+        "charmander",
+        "aerodactyl",
+        "chatot",
+        "murkrow",
+        "dratini",
+        "caterpie",
+        "scyther",
+        "togepi",
+        "pidgey",
+        "yanma",
+        "magikarp"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "psychic",
+      "candidateCount": 7,
+      "families": [
+        "eevee",
+        "chingling",
+        "baltoy",
+        "beldum",
+        "abra",
+        "ralts",
+        "slowpoke"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "bug",
+      "candidateCount": 5,
+      "families": [
+        "anorith",
+        "caterpie",
+        "scyther",
+        "joltik",
+        "yanma"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "rock",
+      "candidateCount": 11,
+      "families": [
+        "geodude",
+        "omanyte",
+        "kabuto",
+        "aerodactyl",
+        "lileep",
+        "anorith",
+        "cranidos",
+        "shieldon",
+        "tyrunt",
+        "scyther",
+        "larvitar"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "ghost",
+      "candidateCount": 6,
+      "families": [
+        "golett",
+        "gastly",
+        "litwick",
+        "honedge",
+        "dreepy",
+        "snorunt"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "dragon",
+      "candidateCount": 6,
+      "families": [
+        "tyrunt",
+        "dreepy",
+        "dratini",
+        "trapinch",
+        "goomy",
+        "gible"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "dark",
+      "candidateCount": 8,
+      "families": [
+        "eevee",
+        "murkrow",
+        "houndour",
+        "zorua",
+        "pawniard",
+        "sneasel",
+        "froakie",
+        "larvitar"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "steel",
+      "candidateCount": 8,
+      "families": [
+        "magnemite",
+        "shieldon",
+        "beldum",
+        "honedge",
+        "pawniard",
+        "scyther",
+        "riolu",
+        "tinkatink"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    },
+    {
+      "type": "fairy",
+      "candidateCount": 6,
+      "families": [
+        "eevee",
+        "jigglypuff",
+        "ralts",
+        "togepi",
+        "clefairy",
+        "tinkatink"
+      ],
+      "proofLevel": "default-form-data-upper-bound-not-legal-preset-validation"
+    }
+  ],
+  "features": [
+    {
+      "id": "baseline",
+      "milestone": "M0",
+      "dependsOn": [],
+      "gates": [
+        "save-migration",
+        "old-replay"
+      ],
+      "deliverable": "Preserve demo, backup, independent save/content versions",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "national-registry",
+      "milestone": "M1",
+      "dependsOn": [
+        "baseline"
+      ],
+      "gates": [
+        "species-coverage",
+        "source-provenance"
+      ],
+      "deliverable": "1025 species plus separate form inventory",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "combat-foundations",
+      "milestone": "M2",
+      "dependsOn": [
+        "national-registry"
+      ],
+      "gates": [
+        "status-order",
+        "determinism"
+      ],
+      "deliverable": "Typed effects, status, crit, weather, terrain, controlled summons",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "alliances",
+      "milestone": "M3",
+      "dependsOn": [
+        "combat-foundations"
+      ],
+      "gates": [
+        "fossil-threshold",
+        "fossil-lethal",
+        "sound-cap",
+        "type-coverage"
+      ],
+      "deliverable": "18 types plus Fossil/Sound/Artificial and retained roles",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "standard64",
+      "milestone": "M3",
+      "dependsOn": [
+        "alliances"
+      ],
+      "gates": [
+        "family-stock",
+        "kit-legality",
+        "asset-smoke"
+      ],
+      "deliverable": "64-family branch-aware curated pack",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "hidden-abilities",
+      "milestone": "M3",
+      "dependsOn": [
+        "combat-foundations"
+      ],
+      "gates": [
+        "hidden-legality",
+        "hidden-single-slot"
+      ],
+      "deliverable": "One legal ability choice, Journey research receipts",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "powers",
+      "milestone": "M5",
+      "dependsOn": [
+        "standard64",
+        "hidden-abilities"
+      ],
+      "gates": [
+        "power-exclusive",
+        "tera-stab",
+        "z-cancel",
+        "mega-ability"
+      ],
+      "deliverable": "Mega/Tera/Z share one public power choice",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "neutral-encounters",
+      "milestone": "M5",
+      "dependsOn": [
+        "standard64"
+      ],
+      "gates": [
+        "encounter-level",
+        "reward-once",
+        "bot-parity"
+      ],
+      "deliverable": "Rounds 1/5/10/15/20/25 with increasing levels",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "legendary-recruits",
+      "milestone": "M5",
+      "dependsOn": [
+        "neutral-encounters"
+      ],
+      "gates": [
+        "permit-sale",
+        "permit-capacity"
+      ],
+      "deliverable": "One separate restricted permit at round 20",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "rocket-journey",
+      "milestone": "M5",
+      "dependsOn": [
+        "combat-foundations",
+        "neutral-encounters"
+      ],
+      "gates": [
+        "rocket-retry"
+      ],
+      "deliverable": "Three milestone nodes with legal teams and one-time rewards",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "journey-campaign",
+      "milestone": "M5",
+      "dependsOn": [
+        "rocket-journey",
+        "powers"
+      ],
+      "gates": [
+        "campaign-resume",
+        "hatch-receipt"
+      ],
+      "deliverable": "Eight gyms, finale, restoration/fishing/Nursery/gardens/camps",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "national-playability",
+      "milestone": "M4",
+      "dependsOn": [
+        "combat-foundations"
+      ],
+      "gates": [
+        "species-coverage",
+        "asset-smoke",
+        "kit-legality"
+      ],
+      "deliverable": "Every base species playable and reachable; exceptional adapters required",
+      "implementationStatus": "planned"
+    },
+    {
+      "id": "release",
+      "milestone": "M6",
+      "dependsOn": [
+        "national-playability",
+        "journey-campaign",
+        "legendary-recruits",
+        "hidden-abilities"
+      ],
+      "gates": [
+        "full-match-1000",
+        "device-memory",
+        "human-onboarding"
+      ],
+      "deliverable": "Measured release package, complete coverage and honest reports",
+      "implementationStatus": "planned"
+    }
+  ],
+  "conceptCoverage": [
+    {
+      "id": "A01",
+      "name": "Automatic battles",
+      "disposition": "required",
+      "decision": "Preserve automatic combat."
+    },
+    {
+      "id": "A02",
+      "name": "Positioning",
+      "disposition": "required",
+      "decision": "Preserve 8x8 board and previews."
+    },
+    {
+      "id": "A03",
+      "name": "Shared recruitment pool",
+      "disposition": "required",
+      "decision": "Finite stock; restricted permits have separate accounting."
+    },
+    {
+      "id": "A04",
+      "name": "Shop, reroll, lock, bench",
+      "disposition": "required",
+      "decision": "Preserve shop, lock and bench."
+    },
+    {
+      "id": "A05",
+      "name": "Economy and interest",
+      "disposition": "required",
+      "decision": "Preserve economy; validate expanded costs and odds."
+    },
+    {
+      "id": "A06",
+      "name": "Three-copy upgrades",
+      "disposition": "required",
+      "decision": "Three-copy family upgrades with explicit branch recipes."
+    },
+    {
+      "id": "A07",
+      "name": "Alliances and roles",
+      "disposition": "required",
+      "decision": "18 types, 3 themes, Guardian/Striker."
+    },
+    {
+      "id": "A08",
+      "name": "Scouting and counterplay",
+      "disposition": "required",
+      "decision": "Scout public kits, abilities and power choices."
+    },
+    {
+      "id": "A09",
+      "name": "PvE intervals",
+      "disposition": "required",
+      "decision": "Six escalating neutral encounter stages."
+    },
+    {
+      "id": "A10",
+      "name": "Trainer specialization",
+      "disposition": "required",
+      "decision": "Preserve three trainer choices."
+    },
+    {
+      "id": "A11",
+      "name": "Elimination and standings",
+      "disposition": "required",
+      "decision": "Preserve deterministic standings and round cap."
+    },
+    {
+      "id": "A12",
+      "name": "Bots, spectating, replays",
+      "disposition": "split",
+      "decision": "Local bots and replay required; online spectators deferred."
+    },
+    {
+      "id": "A13",
+      "name": "Quick and duo modes",
+      "disposition": "deferred",
+      "decision": "Quick preset optional after Standard; multiplayer duo outside release."
+    },
+    {
+      "id": "P01",
+      "name": "Generations",
+      "disposition": "required",
+      "decision": "Pinned generations 1-9; no invented future generation."
+    },
+    {
+      "id": "P02",
+      "name": "Regions and regional Pokédexes",
+      "disposition": "required",
+      "decision": "Regional pools; one complete regional campaign."
+    },
+    {
+      "id": "P03",
+      "name": "National Pokédex",
+      "disposition": "required",
+      "decision": "All 1025 species playable, not merely listed."
+    },
+    {
+      "id": "P04",
+      "name": "Starters and partner Pokémon",
+      "disposition": "required",
+      "decision": "Preserve starters and Journey partners."
+    },
+    {
+      "id": "P05",
+      "name": "Normal evolution",
+      "disposition": "required",
+      "decision": "Species identity separate from normalized rank/level."
+    },
+    {
+      "id": "P06",
+      "name": "Branching evolution",
+      "disposition": "required",
+      "decision": "All authored family branches conserve stock."
+    },
+    {
+      "id": "P07",
+      "name": "Stones, trade, friendship, location evolution",
+      "disposition": "adapted",
+      "decision": "Center/catalyst recipes; NPC Link Cable; no mandatory player trades."
+    },
+    {
+      "id": "P08",
+      "name": "Baby Pokémon",
+      "disposition": "required",
+      "decision": "Babies and encounter-progress Nursery; family stock not duplicated."
+    },
+    {
+      "id": "P09",
+      "name": "Single-stage Pokémon",
+      "disposition": "required",
+      "decision": "Single-stage species rank without fictional evolution."
+    },
+    {
+      "id": "P10",
+      "name": "Regional forms",
+      "disposition": "required",
+      "decision": "Ordinary regional forms with exact legality and separate identity."
+    },
+    {
+      "id": "P11",
+      "name": "Alternate forms",
+      "disposition": "split",
+      "decision": "Required ordinary functional forms; power/fusion exceptions explicitly deferred."
+    },
+    {
+      "id": "P12",
+      "name": "Gender differences, patterns, size",
+      "disposition": "deferred",
+      "decision": "Cosmetic variations inventoried; no promise of all patterns or sizes."
+    },
+    {
+      "id": "P13",
+      "name": "Shinies",
+      "disposition": "required",
+      "decision": "Preserve shiny records; verified cosmetic rendering, report asset coverage."
+    },
+    {
+      "id": "P14",
+      "name": "Favorites, nicknames, ribbons, marks",
+      "disposition": "split",
+      "decision": "Preserve favorites; nicknames cosmetic; ribbons/marks optional."
+    },
+    {
+      "id": "P15",
+      "name": "Boxes and storage",
+      "disposition": "required",
+      "decision": "Searchable collection and National catalogue."
+    },
+    {
+      "id": "P16",
+      "name": "Legendary and Mythical Pokémon",
+      "disposition": "required",
+      "decision": "Restricted League draft and retryable Journey legendary encounters."
+    },
+    {
+      "id": "P17",
+      "name": "Fossils and revival",
+      "disposition": "required",
+      "decision": "Fossil restoration activity and independent combat theme."
+    },
+    {
+      "id": "P18",
+      "name": "Ultra Beasts and Ultra Space",
+      "disposition": "split",
+      "decision": "All Ultra Beast base species required; dedicated Ultra Space campaign deferred."
+    },
+    {
+      "id": "P19",
+      "name": "Paradox Pokémon",
+      "disposition": "required",
+      "decision": "Paradox base species and necessary ability adapters; no dedicated storyline required."
+    },
+    {
+      "id": "P20",
+      "name": "Ditto, Unown, Shedinja, Smeargle",
+      "disposition": "required",
+      "decision": "Exceptional base-species contracts and tests, not generic stat clones."
+    },
+    {
+      "id": "B01",
+      "name": "All 18 ordinary types",
+      "disposition": "required",
+      "decision": "Modern 18-type chart, not historical softened multipliers."
+    },
+    {
+      "id": "B02",
+      "name": "Dual types and STAB",
+      "disposition": "required",
+      "decision": "Modern STAB and dual typing with explicit Tera contract."
+    },
+    {
+      "id": "B03",
+      "name": "Signature moves",
+      "disposition": "required",
+      "decision": "Repeat and signature only; legal alternatives in preparation."
+    },
+    {
+      "id": "B04",
+      "name": "Passive abilities",
+      "disposition": "required",
+      "decision": "One supported legal active ability."
+    },
+    {
+      "id": "B05",
+      "name": "Hidden abilities",
+      "disposition": "required",
+      "decision": "Hidden Ability replaces normal; form-specific mapping."
+    },
+    {
+      "id": "B06",
+      "name": "Physical/special attacks and defenses",
+      "disposition": "required",
+      "decision": "Six canonical stats, not upstream AP/armor."
+    },
+    {
+      "id": "B07",
+      "name": "Speed, move range, and energy",
+      "disposition": "required",
+      "decision": "Preserve tick cadence; explicit ability/movement adapters."
+    },
+    {
+      "id": "B08",
+      "name": "Critical hits, accuracy, evasion",
+      "disposition": "split",
+      "decision": "Critical hits and move accuracy required; general evasion-stage system deferred unless required by approved kit."
+    },
+    {
+      "id": "B09",
+      "name": "Burn, poison, paralysis, sleep, freeze",
+      "disposition": "required",
+      "decision": "Poison/toxic, sleep, freeze with bounded control."
+    },
+    {
+      "id": "B10",
+      "name": "Confusion, flinch, taunt, silence, cleanse",
+      "disposition": "split",
+      "decision": "Preserve confusion/flinch; cleanse/protection required; taunt/silence only via individually contracted legal kits."
+    },
+    {
+      "id": "B11",
+      "name": "Weather",
+      "disposition": "required",
+      "decision": "Sun/Rain/Sand/Snow and legal weather abilities."
+    },
+    {
+      "id": "B12",
+      "name": "Terrain",
+      "disposition": "required",
+      "decision": "Four terrains with grounded eligibility."
+    },
+    {
+      "id": "B13",
+      "name": "Trick Room, Tailwind, entry hazards",
+      "disposition": "split",
+      "decision": "Kit-specific hazards/Tailwind/Trick Room must have separate contracts; no unimplemented move advertised."
+    },
+    {
+      "id": "B14",
+      "name": "Summons, substitutes, clones",
+      "disposition": "required",
+      "decision": "Bounded summons/substitute/copy with no rewards or stock."
+    },
+    {
+      "id": "B15",
+      "name": "Mega Evolution",
+      "disposition": "required",
+      "decision": "Mega power path; 13-form showcase; broader forms separately tracked."
+    },
+    {
+      "id": "B16",
+      "name": "Terastallization",
+      "disposition": "required",
+      "decision": "18 ordinary Tera types; explicit exceptional-form eligibility."
+    },
+    {
+      "id": "B17",
+      "name": "Z-Moves",
+      "disposition": "required",
+      "decision": "18 generic damaging Z families; signature-exclusive/status Z deferred."
+    },
+    {
+      "id": "B18",
+      "name": "Dynamax",
+      "disposition": "deferred",
+      "decision": "Dynamax requires a separate mode and contract."
+    },
+    {
+      "id": "B19",
+      "name": "Gigantamax",
+      "disposition": "deferred",
+      "decision": "Gigantamax depends on deferred Dynamax."
+    },
+    {
+      "id": "B20",
+      "name": "Primal Reversion, Ultra Burst, fusion forms",
+      "disposition": "deferred",
+      "decision": "Primal/Ultra Burst/fusion transformations; their base species still required."
+    },
+    {
+      "id": "B21",
+      "name": "Z-A additions and Z Mega forms",
+      "disposition": "deferred",
+      "decision": "New Z-A-specific rules/forms require verified adapters; inventory them honestly."
+    },
+    {
+      "id": "B22",
+      "name": "Stellar Tera",
+      "disposition": "deferred",
+      "decision": "Stellar Tera outside initial Standard."
+    },
+    {
+      "id": "J01",
+      "name": "Wild Pokémon encounters",
+      "disposition": "required",
+      "decision": "National encounter access and six neutral stages."
+    },
+    {
+      "id": "J02",
+      "name": "Catching and Poké Balls",
+      "disposition": "required",
+      "decision": "Stock-backed League rewards; Journey capture probabilities."
+    },
+    {
+      "id": "J03",
+      "name": "Great/Ultra/special balls",
+      "disposition": "split",
+      "decision": "Preserve Poke/Great Balls, add ordinary Ultra Ball; specialized/Master Ball scenarios optional."
+    },
+    {
+      "id": "J04",
+      "name": "Pokémon Center",
+      "disposition": "required",
+      "decision": "Free Center, recovery and ability/evolution services."
+    },
+    {
+      "id": "J05",
+      "name": "Trainer health versus Pokémon health",
+      "disposition": "required",
+      "decision": "Trainer elimination separate from per-battle Pokemon HP."
+    },
+    {
+      "id": "J06",
+      "name": "Routes, towns, caves, biomes",
+      "disposition": "required",
+      "decision": "Branching node map, not an open world."
+    },
+    {
+      "id": "J07",
+      "name": "Gym Leaders and badges",
+      "disposition": "required",
+      "decision": "Eight distinct gyms and persistent badges."
+    },
+    {
+      "id": "J08",
+      "name": "Elite Four and Champion",
+      "disposition": "required",
+      "decision": "Five-battle finale, checkpoints and free recovery access."
+    },
+    {
+      "id": "J09",
+      "name": "Regional leagues and competitive ladder",
+      "disposition": "split",
+      "decision": "Regional adventure/pools required; online ranking deferred."
+    },
+    {
+      "id": "J10",
+      "name": "Rivals, professors, villain teams",
+      "disposition": "required",
+      "decision": "Three-node Rocket arc; short original professor/rival guidance."
+    },
+    {
+      "id": "J11",
+      "name": "Day/night and seasons",
+      "disposition": "adapted",
+      "decision": "Explicit route conditions for needed evolutions; no real-clock attendance gate."
+    },
+    {
+      "id": "J12",
+      "name": "Friendship and affection",
+      "disposition": "adapted",
+      "decision": "Encounter progress/Center friendship recipes; no permanent League advantage."
+    },
+    {
+      "id": "J13",
+      "name": "Eggs and daycare/nursery",
+      "disposition": "required",
+      "decision": "Three-encounter hatching; no real-time incubation."
+    },
+    {
+      "id": "J14",
+      "name": "Breeding",
+      "disposition": "deferred",
+      "decision": "Breeding genetics outside update; Nursery is sufficient."
+    },
+    {
+      "id": "J15",
+      "name": "Natures, IVs, EVs, training",
+      "disposition": "deferred",
+      "decision": "Neutral IV31/EV0 baseline; no nature/EV/IV grind."
+    },
+    {
+      "id": "J16",
+      "name": "Safari Zone and outbreaks",
+      "disposition": "deferred",
+      "decision": "Dedicated Safari/outbreak modes optional; species reachable elsewhere."
+    },
+    {
+      "id": "J17",
+      "name": "Fishing and exploration abilities",
+      "disposition": "required",
+      "decision": "Fishing and encounter choices, no HM move tax."
+    },
+    {
+      "id": "J18",
+      "name": "Camping, picnics, curry, sandwiches",
+      "disposition": "adapted",
+      "decision": "One non-stacking camp modifier using existing interface."
+    },
+    {
+      "id": "J19",
+      "name": "Battle Tower/Frontier/Tree",
+      "disposition": "deferred",
+      "decision": "Separate Tower/Frontier campaign after base release."
+    },
+    {
+      "id": "J20",
+      "name": "Raids: Max, Tera, legendary",
+      "disposition": "split",
+      "decision": "Local boss encounters required; Max/Tera raid rules and co-op deferred."
+    },
+    {
+      "id": "J21",
+      "name": "Contests, performance, photography",
+      "disposition": "deferred",
+      "decision": "Contests, performance and photography outside update."
+    },
+    {
+      "id": "J22",
+      "name": "Shadow Pokémon and purification",
+      "disposition": "deferred",
+      "decision": "Shadow/purification spin-off pack outside update."
+    },
+    {
+      "id": "J23",
+      "name": "Trading and trade evolutions",
+      "disposition": "split",
+      "decision": "NPC evolution catalyst required; account trading deferred."
+    },
+    {
+      "id": "I01",
+      "name": "Held items",
+      "disposition": "required",
+      "decision": "One ordinary held item; free preparation transfer."
+    },
+    {
+      "id": "I02",
+      "name": "Berries",
+      "disposition": "required",
+      "decision": "Berries reset in League; source and trigger contracts."
+    },
+    {
+      "id": "I03",
+      "name": "Potions, revives, antidotes",
+      "disposition": "adapted",
+      "decision": "Center and small preparation-only recovery set; no battle consumable micromanagement."
+    },
+    {
+      "id": "I04",
+      "name": "TMs/TRs and move tutoring",
+      "disposition": "adapted",
+      "decision": "Authored legal signature alternatives; no four-move manual loadout."
+    },
+    {
+      "id": "I05",
+      "name": "Rare Candy and experience",
+      "disposition": "adapted",
+      "decision": "Explicit Journey growth recipes only; no persistent League power."
+    },
+    {
+      "id": "I06",
+      "name": "Mega Stones, Key Stones, Tera Orbs, Z-Crystals",
+      "disposition": "required",
+      "decision": "Single power panel represents stone/orb/crystal; no second bag."
+    },
+    {
+      "id": "I07",
+      "name": "Apricorns and crafting",
+      "disposition": "deferred",
+      "decision": "Apricorn crafting unnecessary for core loop."
+    },
+    {
+      "id": "I08",
+      "name": "Bag and Poké Mart",
+      "disposition": "required",
+      "decision": "Existing bag/claim tray, simple Journey supplies."
+    },
+    {
+      "id": "I09",
+      "name": "Trainer customization and partner following",
+      "disposition": "split",
+      "decision": "Preserve cosmetic partner identity; full avatar wardrobe optional."
+    },
+    {
+      "id": "I10",
+      "name": "Achievements and research tasks",
+      "disposition": "required",
+      "decision": "Research and idempotent progression, no compulsory daily login."
+    },
+    {
+      "id": "I11",
+      "name": "Friends and private lobbies",
+      "disposition": "deferred",
+      "decision": "Friends/private online lobbies require separate networking."
+    },
+    {
+      "id": "I12",
+      "name": "Preset emotes and communication",
+      "disposition": "deferred",
+      "decision": "Online communication outside local update."
+    },
+    {
+      "id": "I13",
+      "name": "Rule sharing and content packs",
+      "disposition": "split",
+      "decision": "Versioned validated packs/replays required; arbitrary executable mods excluded."
+    },
+    {
+      "id": "I14",
+      "name": "Accessibility and localization",
+      "disposition": "required",
+      "decision": "Keyboard/reduced-motion/readability; extract strings, translations need actual review."
+    }
+  ],
+  "upstreamSynergyDecisions": [
+    {
+      "id": "NORMAL",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FLYING",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FIELD",
+      "disposition": "defer-pack-experiment"
+    },
+    {
+      "id": "DARK",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "GROUND",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "PSYCHIC",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "GRASS",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "BUG",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "WATER",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "AQUATIC",
+      "disposition": "Journey-fishing"
+    },
+    {
+      "id": "POISON",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FAIRY",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FIGHTING",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FIRE",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "GHOST",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "ROCK",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "MONSTER",
+      "disposition": "defer-predator-experiment"
+    },
+    {
+      "id": "AMORPHOUS",
+      "disposition": "defer-diversity-experiment"
+    },
+    {
+      "id": "WILD",
+      "disposition": "encounter-pools-not-extra-League-economy"
+    },
+    {
+      "id": "SOUND",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "FLORA",
+      "disposition": "Journey-garden"
+    },
+    {
+      "id": "STEEL",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "ELECTRIC",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "ICE",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "BABY",
+      "disposition": "Journey-Nursery"
+    },
+    {
+      "id": "HUMAN",
+      "disposition": "represented-by-existing-Striker-role"
+    },
+    {
+      "id": "DRAGON",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "LIGHT",
+      "disposition": "defer-spotlight-experiment"
+    },
+    {
+      "id": "GOURMET",
+      "disposition": "Journey-camp"
+    },
+    {
+      "id": "FOSSIL",
+      "disposition": "adapt-as-alliance"
+    },
+    {
+      "id": "ARTIFICIAL",
+      "disposition": "adapt-as-alliance"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fossil-threshold",
+      "given": "Tier-2 Fossil maxHP=600, HP=300; main damage=100; Sitrus available.",
+      "expected": "Snapshot HP=200 triggers once; Sitrus heals 150 to HP=350; new shield=90 and offenses +10% last 120 ticks.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "fossil-lethal",
+      "given": "Same unit HP=300; main damage=300; no survival effect.",
+      "expected": "HP=0; faint; no shield or revival.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "sound-cap",
+      "given": "Two tier-4 sound sources release together; recipient has 0/100 energy, no pulses in prior 60 ticks.",
+      "expected": "Recipient gains 10 total, not 20; source action-key ordering is stable; no recursive cast event.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "hidden-legality",
+      "given": "Greninja ability choices compiled from pinned exact-form mapping.",
+      "expected": "Protean is offered as Hidden Ability only when adapter passes; Battle Bond is not relabeled Hidden Ability.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "hidden-single-slot",
+      "given": "Venusaur changes Overgrow to Chlorophyll in preparation.",
+      "expected": "Only Chlorophyll responds in combat; no Overgrow low-HP boost remains.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "power-exclusive",
+      "given": "Player has selected Tera, then selects a valid Mega before lock.",
+      "expected": "TeamPower is replaced by Mega; no Tera modifier remains; reject a malformed payload containing two powers.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "tera-stab",
+      "given": "Water/Flying unit without Adaptability becomes Fire Tera.",
+      "expected": "Defense uses Fire only; Water/Flying/Fire damage STAB 1.5 each; other types 1; no alliance membership change.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "z-cancel",
+      "given": "Eligible 80-power signature starts Z at 100 energy, then flinch before release.",
+      "expected": "Power would be 128; energy and Z charge remain spent; next successful signature is ordinary; no damage from canceled cast.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "mega-ability",
+      "given": "Charizard with Solar Power selects Mega X and ordinary item.",
+      "expected": "Mega uses verified Tough Claws, not Solar Power too; original ability/item selection restored after battle.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "encounter-level",
+      "given": "Round-10 Fossil encounter compiles for two different player board strengths.",
+      "expected": "Same three species, level 45, formation and legal kits; no player-strength scaling or second rank-stat bonus.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "reward-once",
+      "given": "Round-10 surviving seat loses, chooses 2-gold catch salvage, then reloads and resubmits receipt.",
+      "expected": "Loss HP=2; power unlock and ordinary reward access remain; catch gold added exactly once; unselected stock returned once.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "bot-parity",
+      "given": "Human and bot resolve the same neutral stage under the same reward policy.",
+      "expected": "Both receive identical reward categories, fallback values and accounting; neither earns per-monster gold or PvP streak progress.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "permit-sale",
+      "given": "Seat claims a round-20 restricted recruit, then sells it and reloads sale.",
+      "expected": "Sale adds 5 gold once; permit is spent; ordinary pool unchanged; item returned once; no replacement draft.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "permit-capacity",
+      "given": "Seat with full bench times out on unclaimed restricted draft.",
+      "expected": "Receives 5 gold once; no extra unit, hidden bench space or pending reusable permit.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "rocket-retry",
+      "given": "Lose then win then replay Jessie/James node; first win already claimed item.",
+      "expected": "Loss permits retry; badge/specimens retained; item awarded once; repeated victory gives no second unique reward.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "hatch-receipt",
+      "given": "Egg has two steps; encounter completion receipt submitted twice.",
+      "expected": "Egg advances to three and hatches once; no fourth step, duplicate specimen or extra League stock.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "save-migration",
+      "given": "Load representative v0.5 profile with caught/shiny/favorite/research/badges and an incompatible active match.",
+      "expected": "Preserve profile; retain/export old match checkpoint; explicit version restart, never reset entire profile.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "old-replay",
+      "given": "Execute pinned v0.5 replay through retained preset.",
+      "expected": "Hash and final state match captured baseline.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "species-coverage",
+      "given": "Compile full National release.",
+      "expected": "Exactly all IDs 1..1025 have required kit/asset/access/replay evidence; missing any blocks full-National release.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "source-provenance",
+      "given": "Compile a canonical field or a learnset without pinned evidence.",
+      "expected": "Content fails with field/source reason; no inferred default supplied.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "status-order",
+      "given": "Sleep target takes positive direct HP damage in a simultaneous batch.",
+      "expected": "It wakes after the hit; receives 20-tick sleep/freeze immunity; cannot retroactively release an interrupted cast.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "determinism",
+      "given": "Same seed/commands in worker and main-thread simulation.",
+      "expected": "Ordered event stream and final hash match; rendering cadence has no effect.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "type-coverage",
+      "given": "Compile Standard tiers and allowed branches/costs.",
+      "expected": "Every four-family tier has at least five attainable options, Fossil six has seven; no fabricated tags.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "family-stock",
+      "given": "Buy, reserve, sell, merge, branch, reward and eliminate.",
+      "expected": "Ordinary stock + owned represented tokens + reserved tokens stays equal to initial family stock; permits excluded.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "kit-legality",
+      "given": "Every playable form and selectable move/ability.",
+      "expected": "Exact form and version-group eligibility plus implemented effect fixtures; no type-inferred moves.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "asset-smoke",
+      "given": "Load each advertised form and perform idle/move/attack/faint.",
+      "expected": "Recognizable correct form, valid animations, no generic substitute counted as coverage; release resources after use.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "campaign-resume",
+      "given": "Save/reload between every gym and each of five finale fights.",
+      "expected": "Badges, checkpoints, inventory and receipts preserved; free Center return possible.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "full-match-1000",
+      "given": "Run at least 1000 seeded full Leagues across declared bot policies.",
+      "expected": "All terminate; publish power/trait outcomes, draws, failures and resource checks; investigate dominant or stalled cases.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "device-memory",
+      "given": "Long-session pack churn on main and second lower-end device.",
+      "expected": "Publish peak/steady heap and model counts; cache returns to configured budget; no claim based solely on development machine.",
+      "executionStatus": "not-run-design-expectation"
+    },
+    {
+      "id": "human-onboarding",
+      "given": "Five fresh players attempt onboarding and trait-based team creation.",
+      "expected": "Record completion/help needs and repair blocking issues; simulated users do not count.",
+      "executionStatus": "not-run-design-expectation"
+    }
+  ],
+  "formInventoryBoundary": "All pinned form rows inventoried; triage is not a promise or certification of every form.",
+  "reviewCommands": [
+    "python design/research-v0.6/build-final-plan.py",
+    "python design/research-v0.6/validate-final-plan.py"
+  ]
+}

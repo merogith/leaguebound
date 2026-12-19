@@ -1,0 +1,23 @@
+import React from 'react';
+import {title} from '../data';
+import {megaForms} from './registry';
+import {playableBases} from './player-guide';
+
+export function PlayGuide({tutorial,browse,mega,locked,preparationLesson,journeyLesson}:{preparationLesson:()=>void;journeyLesson:()=>void;tutorial:()=>void;browse:()=>void;mega:()=>void;locked:boolean}){
+ return <div className="play-guide">
+  <p>Pick a team, arrange it on your half of the board, then watch it battle automatically. You never need to choose attacks during a fight.</p>
+  <div className="mode-comparison"><section><h2>League</h2><p>A fresh team every match. Recruit from 64 families, combine three matching copies to upgrade, and outlast seven computer rivals.</p><b>For team building & competition</b></section><section><h2>Journey</h2><p>A continuing adventure. Catch and keep partners, evolve them from their team cards, defeat eight gyms and Team Rocket, then reach the finale.</p><b>For collecting & progression</b></section><section><h2>Training</h2><p>Try any of the {playableBases.length} playable Pokémon and all three powers immediately. Practice battles do not award catches or progress.</p><b>For experimenting freely</b></section></div>
+  <h2>How do I build a team?</h2>
+  <p><b>Tanks</b> take hits up front. Protect <b>DPS</b> for sustained damage. <b>Control</b> disrupts foes. <b>Support</b> helps allies. Roles describe the current kit. Only alliance tags count for buffs, one per deployed family.</p>
+  <p>Melee partners attack next to a foe. Ranged partners can fire from farther away. Physical moves use Attack, special moves use Sp. Atk. Mixed attackers use both. Select a partner to see its weaknesses, change its kit or equip an item.</p>
+  <p>Repeat moves build energy for an automatic signature. Partners close in when a signature needs it. A foe that escapes during windup can dodge the hit.</p>
+  <p>In League, drag to swap positions. Buy with 1–5, lock with L, then select a partner and use W to deploy or reserve it. E sells it. Custom shortcuts take priority. Save 10, 20 or 30 gold to earn 1, 2 or 3 interest.</p>
+  <h2>Which Pokémon can I use?</h2><p>The playable roster includes Pokémon from Generations 1–9. Each generation is partially available. The Pokédex opens on ready Pokémon and shows their exact access route; turn off “Ready to battle only” to browse unfinished entries.</p><button className="secondary" onClick={browse}>Browse playable Pokémon</button>
+  <h2>How do I Mega Evolve?</h2><ol className="guide-list"><li><b>Unlock team powers.</b> League: finish round 10, then use them from round 11. Journey: earn three badges. Training: available immediately.</li><li><b>Select an eligible Pokémon on your board.</b> In League it must be rank 3: combine nine basic copies into three rank-2 copies, then one rank-3 Pokémon. Journey and exact-species Training have no rank requirement.</li><li><b>Choose Mega in Team power.</b> Pick X or Y for Charizard. Start the battle to transform automatically. It reverts afterward.</li></ol><p>No stone hunt is needed. Your ordinary held item stays equipped. Mega, Tera and Z share one team choice; choosing a different power replaces the previous one.</p>
+  <button className="secondary" disabled={locked} onClick={mega}>Try Mega Evolution</button>
+  <details><summary>Available Mega forms ({megaForms.length})</summary><p>{megaForms.map(f=>title(f.form)).join(', ')}.</p></details>
+  <details><summary>What do Tera and Z do?</summary><p><b>Tera:</b> changes a partner’s defensive type and boosts matching attacks for the battle. Its current type is the recommended starting choice.</p><p><b>Z-Move:</b> turns the first supported damaging signature into one powerful attack. Later signatures return to normal. Status signatures cannot use this version of Z.</p><p>Choose during preparation. The last five seconds of League preparation lock your choice. Moving the selected partner to reserve or selling it clears its power.</p></details>
+  <h2>Practice with real actions</h2><div className="button-row"><button className="secondary" disabled={locked} onClick={preparationLesson}>Practice team, items &amp; powers</button><button className="secondary" disabled={locked} onClick={journeyLesson}>Practice capture &amp; evolution</button></div>
+  <h2>Start with one easy loop</h2><p>Buy a Pokémon → Auto deploy → Ready to battle. Then try three copies and one held item. Pause whenever you want time to think.</p><button className="primary full" disabled={locked} onClick={tutorial}>Start guided practice →</button><p className="muted">Guided practice uses the small Classic roster to teach recruiting and evolution. Standard League has the expanded roster and powers.</p>
+ </div>;
+}

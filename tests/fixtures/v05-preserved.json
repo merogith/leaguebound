@@ -1,0 +1,128 @@
+{
+  "rulesHash": "10600071882b88886427084e5202c43bbeedda55c096944dc2d18aadc818b3cd",
+  "fixtures": [
+    {
+      "input": {
+        "id": "opening",
+        "seed": "v05-preserved",
+        "teams": [
+          [
+            {
+              "id": 1,
+              "family": "squirtle",
+              "rank": 3,
+              "pos": 35
+            },
+            {
+              "id": 2,
+              "family": "vulpix",
+              "rank": 2,
+              "pos": 44
+            }
+          ],
+          [
+            {
+              "id": 3,
+              "family": "geodude",
+              "rank": 3,
+              "pos": 27
+            },
+            {
+              "id": 4,
+              "family": "pikachu",
+              "rank": 2,
+              "pos": 12
+            }
+          ]
+        ]
+      },
+      "hash": "68f7b97211b8349741783b61928cb4928a5037ec12f587c0a338cc58a1ff32fb",
+      "winner": 0,
+      "tick": 317
+    },
+    {
+      "input": {
+        "id": "weather",
+        "seed": "v05-preserved",
+        "teams": [
+          [
+            {
+              "id": 1,
+              "family": "squirtle",
+              "rank": 3,
+              "pos": 35
+            },
+            {
+              "id": 2,
+              "family": "vulpix",
+              "rank": 2,
+              "pos": 44,
+              "weatherMove": "sunny-day"
+            }
+          ],
+          [
+            {
+              "id": 3,
+              "family": "geodude",
+              "rank": 3,
+              "pos": 27
+            },
+            {
+              "id": 4,
+              "family": "pikachu",
+              "rank": 2,
+              "pos": 12
+            }
+          ]
+        ]
+      },
+      "hash": "6c083450744d58db12a0ccd7782c5afda0530eb8e1c36a7cb2d69de7ba59faee",
+      "winner": 0,
+      "tick": 275
+    },
+    {
+      "input": {
+        "id": "mega",
+        "seed": "v05-preserved",
+        "teams": [
+          [
+            {
+              "id": 1,
+              "family": "charmander",
+              "rank": 3,
+              "pos": 35
+            },
+            {
+              "id": 2,
+              "family": "vulpix",
+              "rank": 2,
+              "pos": 44
+            }
+          ],
+          [
+            {
+              "id": 3,
+              "family": "geodude",
+              "rank": 3,
+              "pos": 27
+            },
+            {
+              "id": 4,
+              "family": "pikachu",
+              "rank": 2,
+              "pos": 12
+            }
+          ]
+        ],
+        "megas": [
+          1,
+          null
+        ]
+      },
+      "hash": "f32274a0eb2a146fa99811263fc1ad8a21e824590da240a59faf4880d0594419",
+      "winner": 0,
+      "tick": 212
+    }
+  ],
+  "save": "{\"state\":{\"version\":1,\"rulesHash\":\"10600071882b88886427084e5202c43bbeedda55c096944dc2d18aadc818b3cd\",\"profile\":{\"version\":1,\"dex\":{\"pikachu\":{\"seen\":true,\"caught\":2,\"evolved\":1,\"shiny\":true,\"favorite\":true}},\"research\":70,\"pity\":8,\"badges\":[\"quarry\"],\"receipts\":[\"preserved-catch\"],\"matches\":2,\"wins\":1,\"settings\":{\"sfx\":0.5,\"music\":0.15,\"reducedMotion\":false,\"lowEffects\":false,\"shiny\":false}},\"match\":{\"version\":1,\"id\":\"league-dd778ebb4f14\",\"config\":{\"preset\":\"leaguebound-lab\",\"seed\":\"meadow-2026\",\"families\":[\"bulbasaur\",\"charmander\",\"squirtle\",\"pikachu\",\"oddish\",\"poliwag\",\"vulpix\",\"magnemite\",\"geodude\",\"machop\",\"eevee\",\"snorlax\"],\"mega\":true,\"pace\":\"standard\"},\"round\":1,\"phase\":\"prepare\",\"remaining\":45,\"seats\":[{\"id\":0,\"name\":\"You\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"poliwag\",\"bulbasaur\",\"charmander\",\"squirtle\",\"geodude\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":1,\"name\":\"Fern\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"pikachu\",\"squirtle\",\"poliwag\",\"pikachu\",\"oddish\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":2,\"name\":\"Orion\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"pikachu\",\"magnemite\",\"vulpix\",\"geodude\",\"vulpix\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":3,\"name\":\"Misty\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"oddish\",\"geodude\",\"magnemite\",\"charmander\",\"pikachu\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":4,\"name\":\"Kai\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"oddish\",\"bulbasaur\",\"geodude\",\"vulpix\",\"vulpix\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":5,\"name\":\"Sage\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"oddish\",\"magnemite\",\"pikachu\",\"charmander\",\"geodude\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":6,\"name\":\"Luna\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"magnemite\",\"charmander\",\"vulpix\",\"oddish\",\"oddish\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0},{\"id\":7,\"name\":\"Ash\",\"hp\":100,\"gold\":8,\"level\":3,\"xp\":0,\"units\":[],\"shop\":[\"geodude\",\"squirtle\",\"bulbasaur\",\"poliwag\",\"bulbasaur\"],\"locked\":false,\"bag\":[],\"claims\":[],\"trainer\":\"\",\"streak\":0,\"lastResult\":\"\",\"wins\":0,\"dealt\":0,\"ghosts\":0}],\"pool\":{\"bulbasaur\":26,\"charmander\":26,\"squirtle\":27,\"pikachu\":25,\"oddish\":24,\"poliwag\":27,\"vulpix\":20,\"magnemite\":21,\"geodude\":19,\"machop\":18,\"eevee\":18,\"snorlax\":12},\"nextId\":1,\"serial\":80,\"processed\":[],\"rewards\":[],\"fights\":[],\"rankings\":[],\"megaUnlocked\":false}},\"checksum\":\"e9232ca48270ab425a5e7ccec7527554fb083d1dd88c8b2dea6b21193ab3110f\"}"
+}

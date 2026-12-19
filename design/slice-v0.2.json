@@ -1,0 +1,1485 @@
+{
+  "id": "leaguebound-slice",
+  "version": "0.2.0-design",
+  "status": "superseded-historical-design",
+  "tickHz": 20,
+  "board": {
+    "width": 8,
+    "height": 8,
+    "homeRows": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "enemyRows": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "rankHpPercent": [
+    100,
+    180,
+    324
+  ],
+  "rankPowerPercent": [
+    100,
+    160,
+    256
+  ],
+  "units": [
+    {
+      "id": "bulbasaur",
+      "name": "Bulbasaur",
+      "cost": 1,
+      "role": "Support",
+      "alliances": [
+        "Grass"
+      ],
+      "stock": 30,
+      "move": "seed_drain",
+      "passive": "overgrow_care",
+      "attackTicks": 26,
+      "range": 3,
+      "moveTicks": 9,
+      "energy": 80,
+      "startEnergy": 10,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Bulbasaur",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 650,
+          "attack": 38,
+          "power": 90,
+          "defense": 20,
+          "specialDefense": 25
+        },
+        {
+          "rank": 2,
+          "form": "Ivysaur",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 1170,
+          "attack": 60,
+          "power": 144,
+          "defense": 20,
+          "specialDefense": 25
+        },
+        {
+          "rank": 3,
+          "form": "Venusaur",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 2106,
+          "attack": 97,
+          "power": 230,
+          "defense": 20,
+          "specialDefense": 25
+        }
+      ]
+    },
+    {
+      "id": "charmander",
+      "name": "Charmander",
+      "cost": 1,
+      "role": "Striker",
+      "alliances": [
+        "Fire"
+      ],
+      "stock": 30,
+      "move": "flame_arc",
+      "passive": "blaze",
+      "attackTicks": 22,
+      "range": 2,
+      "moveTicks": 9,
+      "energy": 100,
+      "startEnergy": 10,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Charmander",
+          "types": [
+            "Fire"
+          ],
+          "hp": 600,
+          "attack": 50,
+          "power": 80,
+          "defense": 15,
+          "specialDefense": 15
+        },
+        {
+          "rank": 2,
+          "form": "Charmeleon",
+          "types": [
+            "Fire"
+          ],
+          "hp": 1080,
+          "attack": 80,
+          "power": 128,
+          "defense": 15,
+          "specialDefense": 15
+        },
+        {
+          "rank": 3,
+          "form": "Charizard",
+          "types": [
+            "Fire",
+            "Flying"
+          ],
+          "hp": 1944,
+          "attack": 128,
+          "power": 204,
+          "defense": 15,
+          "specialDefense": 15
+        }
+      ]
+    },
+    {
+      "id": "squirtle",
+      "name": "Squirtle",
+      "cost": 1,
+      "role": "Guardian",
+      "alliances": [
+        "Water"
+      ],
+      "stock": 30,
+      "move": "water_line",
+      "passive": "shell_guard",
+      "attackTicks": 28,
+      "range": 1,
+      "moveTicks": 10,
+      "energy": 100,
+      "startEnergy": 20,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Squirtle",
+          "types": [
+            "Water"
+          ],
+          "hp": 800,
+          "attack": 40,
+          "power": 75,
+          "defense": 40,
+          "specialDefense": 30
+        },
+        {
+          "rank": 2,
+          "form": "Wartortle",
+          "types": [
+            "Water"
+          ],
+          "hp": 1440,
+          "attack": 64,
+          "power": 120,
+          "defense": 40,
+          "specialDefense": 30
+        },
+        {
+          "rank": 3,
+          "form": "Blastoise",
+          "types": [
+            "Water"
+          ],
+          "hp": 2592,
+          "attack": 102,
+          "power": 192,
+          "defense": 40,
+          "specialDefense": 30
+        }
+      ]
+    },
+    {
+      "id": "pikachu",
+      "name": "Pikachu",
+      "cost": 1,
+      "role": "Striker",
+      "alliances": [
+        "Electric"
+      ],
+      "stock": 30,
+      "move": "chain_spark",
+      "passive": "static_charge",
+      "attackTicks": 20,
+      "range": 3,
+      "moveTicks": 8,
+      "energy": 80,
+      "startEnergy": 15,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Pikachu",
+          "types": [
+            "Electric"
+          ],
+          "hp": 550,
+          "attack": 45,
+          "power": 100,
+          "defense": 10,
+          "specialDefense": 20
+        },
+        {
+          "rank": 2,
+          "form": "Raichu",
+          "types": [
+            "Electric"
+          ],
+          "hp": 990,
+          "attack": 72,
+          "power": 160,
+          "defense": 10,
+          "specialDefense": 20
+        },
+        {
+          "rank": 3,
+          "form": "Raichu",
+          "types": [
+            "Electric"
+          ],
+          "hp": 1782,
+          "attack": 115,
+          "power": 256,
+          "defense": 10,
+          "specialDefense": 20
+        }
+      ]
+    },
+    {
+      "id": "oddish",
+      "name": "Oddish",
+      "cost": 1,
+      "role": "Support",
+      "alliances": [
+        "Grass"
+      ],
+      "stock": 30,
+      "move": "drain_patch",
+      "passive": "rooted_recovery",
+      "attackTicks": 30,
+      "range": 3,
+      "moveTicks": 10,
+      "energy": 90,
+      "startEnergy": 20,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Oddish",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 600,
+          "attack": 30,
+          "power": 95,
+          "defense": 20,
+          "specialDefense": 30
+        },
+        {
+          "rank": 2,
+          "form": "Gloom",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 1080,
+          "attack": 48,
+          "power": 152,
+          "defense": 20,
+          "specialDefense": 30
+        },
+        {
+          "rank": 3,
+          "form": "Vileplume",
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "hp": 1944,
+          "attack": 76,
+          "power": 243,
+          "defense": 20,
+          "specialDefense": 30
+        }
+      ]
+    },
+    {
+      "id": "poliwag",
+      "name": "Poliwag",
+      "cost": 1,
+      "role": "Striker",
+      "alliances": [
+        "Water"
+      ],
+      "stock": 30,
+      "move": "bubble_burst",
+      "passive": "swift_swim",
+      "attackTicks": 23,
+      "range": 1,
+      "moveTicks": 9,
+      "energy": 90,
+      "startEnergy": 10,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Poliwag",
+          "types": [
+            "Water"
+          ],
+          "hp": 720,
+          "attack": 48,
+          "power": 70,
+          "defense": 25,
+          "specialDefense": 20
+        },
+        {
+          "rank": 2,
+          "form": "Poliwhirl",
+          "types": [
+            "Water"
+          ],
+          "hp": 1296,
+          "attack": 76,
+          "power": 112,
+          "defense": 25,
+          "specialDefense": 20
+        },
+        {
+          "rank": 3,
+          "form": "Poliwrath",
+          "types": [
+            "Water",
+            "Fighting"
+          ],
+          "hp": 2332,
+          "attack": 122,
+          "power": 179,
+          "defense": 25,
+          "specialDefense": 20
+        }
+      ]
+    },
+    {
+      "id": "vulpix",
+      "name": "Vulpix",
+      "cost": 2,
+      "role": "Striker",
+      "alliances": [
+        "Fire"
+      ],
+      "stock": 25,
+      "move": "ember_orb",
+      "passive": "lasting_ember",
+      "attackTicks": 24,
+      "range": 3,
+      "moveTicks": 9,
+      "energy": 90,
+      "startEnergy": 20,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Vulpix",
+          "types": [
+            "Fire"
+          ],
+          "hp": 650,
+          "attack": 45,
+          "power": 115,
+          "defense": 20,
+          "specialDefense": 35
+        },
+        {
+          "rank": 2,
+          "form": "Ninetales",
+          "types": [
+            "Fire"
+          ],
+          "hp": 1170,
+          "attack": 72,
+          "power": 184,
+          "defense": 20,
+          "specialDefense": 35
+        },
+        {
+          "rank": 3,
+          "form": "Ninetales",
+          "types": [
+            "Fire"
+          ],
+          "hp": 2106,
+          "attack": 115,
+          "power": 294,
+          "defense": 20,
+          "specialDefense": 35
+        }
+      ]
+    },
+    {
+      "id": "magnemite",
+      "name": "Magnemite",
+      "cost": 2,
+      "role": "Guardian",
+      "alliances": [
+        "Electric"
+      ],
+      "stock": 25,
+      "move": "magnetic_pulse",
+      "passive": "magnetic_brace",
+      "attackTicks": 26,
+      "range": 2,
+      "moveTicks": 10,
+      "energy": 100,
+      "startEnergy": 20,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Magnemite",
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "hp": 760,
+          "attack": 42,
+          "power": 100,
+          "defense": 45,
+          "specialDefense": 35
+        },
+        {
+          "rank": 2,
+          "form": "Magneton",
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "hp": 1368,
+          "attack": 67,
+          "power": 160,
+          "defense": 45,
+          "specialDefense": 35
+        },
+        {
+          "rank": 3,
+          "form": "Magnezone",
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "hp": 2462,
+          "attack": 107,
+          "power": 256,
+          "defense": 45,
+          "specialDefense": 35
+        }
+      ]
+    },
+    {
+      "id": "geodude",
+      "name": "Geodude",
+      "cost": 2,
+      "role": "Guardian",
+      "alliances": [],
+      "stock": 25,
+      "move": "rock_slam",
+      "passive": "sturdy_guard",
+      "attackTicks": 30,
+      "range": 1,
+      "moveTicks": 11,
+      "energy": 100,
+      "startEnergy": 0,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Geodude",
+          "types": [
+            "Rock",
+            "Ground"
+          ],
+          "hp": 980,
+          "attack": 55,
+          "power": 50,
+          "defense": 60,
+          "specialDefense": 15
+        },
+        {
+          "rank": 2,
+          "form": "Graveler",
+          "types": [
+            "Rock",
+            "Ground"
+          ],
+          "hp": 1764,
+          "attack": 88,
+          "power": 80,
+          "defense": 60,
+          "specialDefense": 15
+        },
+        {
+          "rank": 3,
+          "form": "Golem",
+          "types": [
+            "Rock",
+            "Ground"
+          ],
+          "hp": 3175,
+          "attack": 140,
+          "power": 128,
+          "defense": 60,
+          "specialDefense": 15
+        }
+      ]
+    },
+    {
+      "id": "machop",
+      "name": "Machop",
+      "cost": 3,
+      "role": "Striker",
+      "alliances": [],
+      "stock": 18,
+      "move": "breaking_strike",
+      "passive": "focus_chain",
+      "attackTicks": 22,
+      "range": 1,
+      "moveTicks": 9,
+      "energy": 80,
+      "startEnergy": 0,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Machop",
+          "types": [
+            "Fighting"
+          ],
+          "hp": 900,
+          "attack": 75,
+          "power": 55,
+          "defense": 35,
+          "specialDefense": 25
+        },
+        {
+          "rank": 2,
+          "form": "Machoke",
+          "types": [
+            "Fighting"
+          ],
+          "hp": 1620,
+          "attack": 120,
+          "power": 88,
+          "defense": 35,
+          "specialDefense": 25
+        },
+        {
+          "rank": 3,
+          "form": "Machamp",
+          "types": [
+            "Fighting"
+          ],
+          "hp": 2916,
+          "attack": 192,
+          "power": 140,
+          "defense": 35,
+          "specialDefense": 25
+        }
+      ]
+    },
+    {
+      "id": "eevee",
+      "name": "Eevee",
+      "cost": 3,
+      "role": "Support",
+      "alliances": [],
+      "stock": 18,
+      "move": "swift",
+      "passive": "adaptable_partner",
+      "attackTicks": 23,
+      "range": 2,
+      "moveTicks": 9,
+      "energy": 80,
+      "startEnergy": 20,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Eevee",
+          "types": [
+            "Normal"
+          ],
+          "hp": 800,
+          "attack": 55,
+          "power": 100,
+          "defense": 30,
+          "specialDefense": 30
+        },
+        {
+          "rank": 2,
+          "form": "Selected branch",
+          "types": [],
+          "hp": 1440,
+          "attack": 88,
+          "power": 160,
+          "defense": 30,
+          "specialDefense": 30
+        },
+        {
+          "rank": 3,
+          "form": "Selected branch",
+          "types": [],
+          "hp": 2592,
+          "attack": 140,
+          "power": 256,
+          "defense": 30,
+          "specialDefense": 30
+        }
+      ]
+    },
+    {
+      "id": "snorlax",
+      "name": "Snorlax",
+      "cost": 4,
+      "role": "Guardian",
+      "alliances": [],
+      "stock": 12,
+      "move": "rest_slam",
+      "passive": "thick_sleep",
+      "attackTicks": 31,
+      "range": 1,
+      "moveTicks": 12,
+      "energy": 120,
+      "startEnergy": 30,
+      "ranks": [
+        {
+          "rank": 1,
+          "form": "Snorlax",
+          "types": [
+            "Normal"
+          ],
+          "hp": 1250,
+          "attack": 70,
+          "power": 70,
+          "defense": 40,
+          "specialDefense": 50
+        },
+        {
+          "rank": 2,
+          "form": "Snorlax",
+          "types": [
+            "Normal"
+          ],
+          "hp": 2250,
+          "attack": 112,
+          "power": 112,
+          "defense": 40,
+          "specialDefense": 50
+        },
+        {
+          "rank": 3,
+          "form": "Snorlax",
+          "types": [
+            "Normal"
+          ],
+          "hp": 4050,
+          "attack": 179,
+          "power": 179,
+          "defense": 40,
+          "specialDefense": 50
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": "seed_drain",
+      "name": "Seed Drain",
+      "type": "Grass",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 8,
+      "target": "current enemy",
+      "shape": "single",
+      "maxTargets": 1,
+      "coefficientBp": 5000,
+      "pulses": 4,
+      "pulseTicks": 20,
+      "durationTicks": 80,
+      "effect": "Attach one seed per caster/target; first pulse 20 ticks after release. Heal lowest-HP-fraction ally for floor(60% actual HP damage), only while caster lives."
+    },
+    {
+      "id": "flame_arc",
+      "name": "Flame Arc",
+      "type": "Fire",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 10,
+      "target": "current enemy",
+      "shape": "cone",
+      "length": 3,
+      "maxTargets": 3,
+      "coefficientBp": 16000,
+      "effect": "Apply burn (physical attack -15%, 80 ticks) after surviving damage."
+    },
+    {
+      "id": "water_line",
+      "name": "Water Line",
+      "type": "Water",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 10,
+      "target": "current enemy",
+      "shape": "line",
+      "length": 3,
+      "maxTargets": 3,
+      "coefficientBp": 14000,
+      "effect": "Push surviving primary target one cell along snapshotted facing; blocked/edge destination cancels push only."
+    },
+    {
+      "id": "chain_spark",
+      "name": "Chain Spark",
+      "type": "Electric",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 8,
+      "target": "current enemy",
+      "shape": "chain",
+      "hopRange": 3,
+      "maxTargets": 3,
+      "coefficientsBp": [
+        15000,
+        11000,
+        8000
+      ],
+      "effect": "Select distinct nearest subsequent enemies at release. Resolve chain as one simultaneous damage batch."
+    },
+    {
+      "id": "drain_patch",
+      "name": "Drain Patch",
+      "type": "Grass",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 10,
+      "target": "current enemy tile",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 5,
+      "coefficientBp": 3500,
+      "pulses": 4,
+      "pulseTicks": 20,
+      "durationTicks": 80,
+      "effect": "Stationary zone, first pulse after 20 ticks. Heal caster for floor(30% aggregate actual HP damage/pulse). One zone per caster; recast replaces it."
+    },
+    {
+      "id": "bubble_burst",
+      "name": "Bubble Burst",
+      "type": "Water",
+      "category": "special",
+      "range": 2,
+      "windupTicks": 8,
+      "target": "current enemy tile",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 5,
+      "coefficientBp": 16000,
+      "effect": "No additional status; Swift Swim activates on successful release."
+    },
+    {
+      "id": "ember_orb",
+      "name": "Ember Orb",
+      "type": "Fire",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 12,
+      "target": "current enemy tile",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 3,
+      "coefficientBp": 18000,
+      "effect": "Apply burn for 80 ticks to surviving hit targets. Lasting Ember extends primary target's first eligible burn."
+    },
+    {
+      "id": "magnetic_pulse",
+      "name": "Magnetic Pulse",
+      "type": "Electric",
+      "category": "special",
+      "range": 2,
+      "windupTicks": 10,
+      "target": "nearest enemy at cast start",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 4,
+      "coefficientBp": 15000,
+      "effect": "Paralysis reduces attack and movement speed by 20% for 60 ticks on surviving targets."
+    },
+    {
+      "id": "rock_slam",
+      "name": "Rock Slam",
+      "type": "Rock",
+      "category": "physical",
+      "range": 1,
+      "windupTicks": 12,
+      "target": "self",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 4,
+      "coefficientBp": 15000,
+      "effect": "No knockback or hard control."
+    },
+    {
+      "id": "breaking_strike",
+      "name": "Breaking Strike",
+      "type": "Fighting",
+      "category": "physical",
+      "range": 1,
+      "windupTicks": 10,
+      "target": "current enemy",
+      "shape": "single",
+      "maxTargets": 1,
+      "coefficientBp": 20000,
+      "effect": "After damage, reduce physical defense by 20 for 80 ticks, floor 0. Same named shred refreshes, never stacks."
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "type": "Normal",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 8,
+      "target": "current enemy",
+      "shape": "single",
+      "maxTargets": 1,
+      "coefficientBp": 16000,
+      "effect": "Base Eevee only."
+    },
+    {
+      "id": "flare_burst",
+      "name": "Flare Burst",
+      "type": "Fire",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 10,
+      "target": "current enemy tile",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 3,
+      "coefficientBp": 18000,
+      "effect": "Apply burn 80 ticks."
+    },
+    {
+      "id": "aqua_veil",
+      "name": "Aqua Veil",
+      "type": "Water",
+      "category": "shield",
+      "range": null,
+      "windupTicks": 10,
+      "target": "lowest-HP-fraction living ally",
+      "shape": "primary plus adjacent ally",
+      "maxTargets": 2,
+      "coefficientsBp": [
+        18000,
+        9000
+      ],
+      "durationTicks": 120,
+      "effect": "Select primary then lowest-HP-fraction orthogonally adjacent ally; caster eligible. Shields use power without STAB/type/defense. No second target means one shield."
+    },
+    {
+      "id": "volt_chain",
+      "name": "Volt Chain",
+      "type": "Electric",
+      "category": "special",
+      "range": 3,
+      "windupTicks": 8,
+      "target": "current enemy",
+      "shape": "chain",
+      "hopRange": 3,
+      "maxTargets": 3,
+      "coefficientsBp": [
+        14000,
+        11000,
+        9000
+      ],
+      "effect": "Distinct targets, simultaneous batch; no automatic paralysis."
+    },
+    {
+      "id": "rest_slam",
+      "name": "Rest Slam",
+      "type": "Normal",
+      "category": "physical",
+      "range": 1,
+      "windupTicks": 20,
+      "target": "self",
+      "shape": "diamond",
+      "radius": 1,
+      "maxTargets": 4,
+      "coefficientBp": 20000,
+      "effect": "At successful release, heal floor(18% max HP), then slam. No heal if interrupted. Cannot move/attack during windup."
+    }
+  ],
+  "passives": [
+    {
+      "id": "overgrow_care",
+      "name": "Overgrow Care",
+      "effect": "+15% outgoing healing while caster current HP >50% max; evaluate at heal resolution."
+    },
+    {
+      "id": "blaze",
+      "name": "Blaze",
+      "effect": "+20% signature damage when caster current HP <=one third of max; snapshot at cast start. Does not buff basic attacks."
+    },
+    {
+      "id": "shell_guard",
+      "name": "Shell Guard",
+      "effect": "Once/combat, after a nonlethal batch first leaves HP <=35%, gain shield floor(12% max HP) for 120 ticks."
+    },
+    {
+      "id": "static_charge",
+      "name": "Static Charge",
+      "effect": "First successful basic hit gives +15 energy in addition to normal +10; once/combat."
+    },
+    {
+      "id": "rooted_recovery",
+      "name": "Rooted Recovery",
+      "effect": "+15% healing received from a different living ally; self-heal and alliance pulses excluded."
+    },
+    {
+      "id": "swift_swim",
+      "name": "Swift Swim",
+      "effect": "+20% attack speed for 60 ticks after successful signature release; refresh, no stacking."
+    },
+    {
+      "id": "lasting_ember",
+      "name": "Lasting Ember",
+      "effect": "Once/combat, extend the primary target's successful Ember Orb burn by 20 ticks. Do not consume if primary target died."
+    },
+    {
+      "id": "magnetic_brace",
+      "name": "Magnetic Brace",
+      "effect": "+15 physical defense while orthogonally adjacent to a different real allied Guardian; evaluate before each damage batch."
+    },
+    {
+      "id": "sturdy_guard",
+      "name": "Sturdy Guard",
+      "effect": "Before first incoming damage batch, create shield 100/160/256 by rank for 60 ticks. Activates even if other shields exist; once/combat."
+    },
+    {
+      "id": "focus_chain",
+      "name": "Focus Chain",
+      "effect": "After each successful basic hit on the same target gain +4% physical basic damage for subsequent hits, max20%; reset on target change/death. No signature bonus."
+    },
+    {
+      "id": "adaptable_partner",
+      "name": "Adaptable Partner",
+      "effect": "Base Eevee: first successful signature release by a different real ally grants Eevee +10 energy once/combat."
+    },
+    {
+      "id": "thick_sleep",
+      "name": "Thick Sleep",
+      "effect": "First hard-control application has 50% duration, consumed once/combat; combine with diminishing returns, round up to ticks, minimum5 ticks."
+    },
+    {
+      "id": "flare_drive",
+      "name": "Flare Drive",
+      "effect": "Flareon: +10% signature damage against enemies already burned when cast starts; target-specific snapshot."
+    },
+    {
+      "id": "tidal_guard",
+      "name": "Tidal Guard",
+      "effect": "Vaporeon: +10% outgoing Aqua Veil shield magnitude to each recipient at <=50% HP at release."
+    },
+    {
+      "id": "quick_charge",
+      "name": "Quick Charge",
+      "effect": "Jolteon: refund10 energy on first successful signature release, once/combat."
+    },
+    {
+      "id": "tough_claws",
+      "name": "Tough Claws",
+      "effect": "Mega Charizard X: +10% physical basic damage; replaces Blaze, not additive with it."
+    }
+  ],
+  "items": [
+    {
+      "id": "leftovers",
+      "name": "Leftovers",
+      "effect": "Every40 ticks heal floor(2% max HP), first at t=40; healing modifiers apply.",
+      "trigger": "periodic",
+      "periodTicks": 40
+    },
+    {
+      "id": "sitrus_berry",
+      "name": "Sitrus Berry",
+      "effect": "Once/combat, after nonlethal damage batch leaves HP<=50%, heal floor(20% max HP).",
+      "trigger": "threshold",
+      "charges": 1
+    },
+    {
+      "id": "focus_sash",
+      "name": "Focus Sash",
+      "effect": "Once/combat, if pre-batch HP>1 and incoming aggregate damage after shields is lethal, reduce batch HP damage to currentHP-1. All main packets in batch share the one protection.",
+      "trigger": "lethal",
+      "charges": 1
+    },
+    {
+      "id": "choice_scarf",
+      "name": "Choice Scarf",
+      "effect": "+25% attack speed, -15% signature damage/healing/shield magnitude; no restriction on target or move.",
+      "trigger": "static"
+    },
+    {
+      "id": "assault_vest",
+      "name": "Assault Vest",
+      "effect": "+40 special defense; no casting penalty.",
+      "trigger": "static"
+    },
+    {
+      "id": "rocky_helmet",
+      "name": "Rocky Helmet",
+      "effect": "After a basic hit that caused HP damage while holder survives, reflect20/32/51 neutral physical damage by holder rank; per-attacker cooldown20 ticks. Cannot reflect reflection, cast, or status damage; gives no energy.",
+      "trigger": "basic_hit"
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet",
+      "effect": "+15% direct signature damage of Electric type; no extra alliance count.",
+      "trigger": "static"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "effect": "+15% direct signature damage of Fire type; does not change burn strength/duration.",
+      "trigger": "static"
+    }
+  ],
+  "alliances": [
+    {
+      "id": "fire",
+      "name": "Fire",
+      "thresholds": [
+        2
+      ],
+      "effects": [
+        "+4% signature damage per100 ticks, max5 stacks; first stack at t=100."
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "thresholds": [
+        2
+      ],
+      "effects": [
+        "+1 energy per20 ticks alongside baseline regeneration."
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "Grass",
+      "thresholds": [
+        2
+      ],
+      "effects": [
+        "Heal floor(2% maxHP) every100 ticks; no caster-specific healing bonus."
+      ]
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "thresholds": [
+        2
+      ],
+      "effects": [
+        "+15 starting energy, total start energy clamped to threshold-1."
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "thresholds": [
+        2,
+        4
+      ],
+      "effects": [
+        "8% maxHP shield for120 ticks at start.",
+        "14% maxHP shield for120 ticks at start."
+      ]
+    },
+    {
+      "id": "striker",
+      "name": "Striker",
+      "thresholds": [
+        2,
+        4
+      ],
+      "effects": [
+        "+10% attack speed.",
+        "+20% attack speed."
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "flareon",
+      "family": "eevee",
+      "form": "Flareon",
+      "types": [
+        "Fire"
+      ],
+      "alliances": [
+        "Fire"
+      ],
+      "move": "flare_burst",
+      "passive": "flare_drive"
+    },
+    {
+      "id": "vaporeon",
+      "family": "eevee",
+      "form": "Vaporeon",
+      "types": [
+        "Water"
+      ],
+      "alliances": [
+        "Water"
+      ],
+      "move": "aqua_veil",
+      "passive": "tidal_guard"
+    },
+    {
+      "id": "jolteon",
+      "family": "eevee",
+      "form": "Jolteon",
+      "types": [
+        "Electric"
+      ],
+      "alliances": [
+        "Electric"
+      ],
+      "move": "volt_chain",
+      "passive": "quick_charge"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ace",
+      "name": "Ace Trainer",
+      "effect": "+10 starting energy to designated ally; default highest rank then cost then lowestID."
+    },
+    {
+      "id": "breeder",
+      "name": "Breeder",
+      "effect": "Two lowest maximum-HP allies receive5% maxHP shield for120ticks; lowestID breaks ties."
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "effect": "Two furthest-back allies gain+15% move speed for100ticks; lowestID breaks ties; initial target lines previewed."
+    }
+  ],
+  "mega": {
+    "id": "mega_charizard_x",
+    "family": "charmander",
+    "rank": 3,
+    "form": "Mega Charizard X",
+    "types": [
+      "Fire",
+      "Dragon"
+    ],
+    "hpPercent": 110,
+    "attackPercent": 110,
+    "powerPercent": 110,
+    "defenseFlat": 10,
+    "specialDefenseFlat": 10,
+    "move": "flame_arc",
+    "passive": "tough_claws",
+    "duration": "entire combat",
+    "allianceChange": false
+  },
+  "economy": {
+    "startingCredits": 8,
+    "startingLevel": 3,
+    "reroll": 2,
+    "baseIncome": 5,
+    "interestCap": 3,
+    "interestDivisor": 10,
+    "xpPerRound": 2,
+    "xpPurchase": {
+      "credits": 4,
+      "xp": 4
+    },
+    "nextLevelXp": {
+      "3": 8,
+      "4": 12,
+      "5": 20,
+      "6": 32,
+      "7": 48,
+      "8": 64
+    },
+    "tierOdds": {
+      "3": [
+        75,
+        25,
+        0,
+        0,
+        0
+      ],
+      "4": [
+        55,
+        30,
+        15,
+        0,
+        0
+      ],
+      "5": [
+        40,
+        35,
+        23,
+        2,
+        0
+      ],
+      "6": [
+        25,
+        35,
+        30,
+        10,
+        0
+      ],
+      "7": [
+        15,
+        25,
+        35,
+        23,
+        2
+      ],
+      "8": [
+        10,
+        20,
+        30,
+        33,
+        7
+      ],
+      "9": [
+        5,
+        15,
+        25,
+        40,
+        15
+      ]
+    }
+  },
+  "enabledSystems": {
+    "criticalHits": false,
+    "accuracy": false,
+    "evasion": false,
+    "weather": false,
+    "terrain": false,
+    "summons": false,
+    "poisonApplication": false,
+    "mega": true,
+    "tera": false
+  },
+  "encounters": [
+    {
+      "id": "wild-opening",
+      "round": 1,
+      "units": [
+        {
+          "family": "poliwag",
+          "rank": 1,
+          "tile": "D3"
+        }
+      ],
+      "lossHp": 0,
+      "rewardTier": 1
+    },
+    {
+      "id": "gym-quarry-opening",
+      "templateId": "gym-quarry",
+      "round": 5,
+      "units": [
+        {
+          "family": "geodude",
+          "rank": 1,
+          "tile": "C4"
+        },
+        {
+          "family": "geodude",
+          "rank": 1,
+          "tile": "F4"
+        },
+        {
+          "family": "machop",
+          "rank": 1,
+          "tile": "D3"
+        }
+      ],
+      "lossHp": 2
+    },
+    {
+      "id": "wild-river",
+      "round": 10,
+      "units": [
+        {
+          "family": "squirtle",
+          "rank": 2,
+          "tile": "D4"
+        },
+        {
+          "family": "oddish",
+          "rank": 2,
+          "tile": "E2"
+        },
+        {
+          "family": "geodude",
+          "rank": 1,
+          "tile": "F4"
+        }
+      ],
+      "lossHp": 0,
+      "rewardTier": 2
+    },
+    {
+      "id": "gym-quarry-rematch",
+      "templateId": "gym-quarry",
+      "round": 15,
+      "units": [
+        {
+          "family": "geodude",
+          "rank": 2,
+          "tile": "C4",
+          "item": "assault_vest"
+        },
+        {
+          "family": "geodude",
+          "rank": 2,
+          "tile": "F4"
+        },
+        {
+          "family": "machop",
+          "rank": 2,
+          "tile": "D3"
+        },
+        {
+          "family": "snorlax",
+          "rank": 1,
+          "tile": "E4"
+        }
+      ],
+      "lossHp": 3
+    },
+    {
+      "id": "wild-storm",
+      "round": 20,
+      "units": [
+        {
+          "family": "poliwag",
+          "rank": 3,
+          "tile": "D4"
+        },
+        {
+          "family": "pikachu",
+          "rank": 2,
+          "tile": "E2"
+        },
+        {
+          "family": "oddish",
+          "rank": 2,
+          "tile": "C2"
+        }
+      ],
+      "lossHp": 0,
+      "rewardTier": 3
+    },
+    {
+      "id": "gym-quarry-finale",
+      "templateId": "gym-quarry",
+      "round": 25,
+      "units": [
+        {
+          "family": "geodude",
+          "rank": 3,
+          "tile": "C4",
+          "item": "assault_vest"
+        },
+        {
+          "family": "geodude",
+          "rank": 3,
+          "tile": "F4"
+        },
+        {
+          "family": "machop",
+          "rank": 3,
+          "tile": "D3"
+        },
+        {
+          "family": "snorlax",
+          "rank": 2,
+          "tile": "E4",
+          "item": "leftovers"
+        },
+        {
+          "family": "magnemite",
+          "rank": 2,
+          "tile": "B3"
+        }
+      ],
+      "lossHp": 4
+    }
+  ],
+  "captureRewards": {
+    "maxDistinctOffers": 3,
+    "roundTiers": {
+      "1": 1,
+      "10": 2,
+      "20": 3
+    },
+    "fallback": "highest lower nonempty tier; otherwise original target tier credits",
+    "benchFull": "make space, legal immediate merge, or salvage at offered tier value"
+  },
+  "economyFixtures": [
+    {
+      "id": "ECO01",
+      "lockCredits": 23,
+      "kind": "win",
+      "streakAfter": 4,
+      "expectedIncome": 10,
+      "expectedCredits": 33
+    },
+    {
+      "id": "ECO02",
+      "lockCredits": 8,
+      "kind": "loss",
+      "streakAfter": 3,
+      "expectedIncome": 6,
+      "expectedCredits": 14
+    },
+    {
+      "id": "ECO03",
+      "lockCredits": 40,
+      "kind": "loss",
+      "streakAfter": 6,
+      "expectedIncome": 11,
+      "expectedCredits": 51
+    },
+    {
+      "id": "ECO04",
+      "lockCredits": 8,
+      "kind": "loss",
+      "streakAfter": 1,
+      "expectedIncome": 5,
+      "expectedCredits": 13,
+      "xpNote": "Level 3 XP 6 -> buy 4 -> Level 4 XP 2 -> round 2 XP -> Level 4 XP 4"
+    },
+    {
+      "id": "ECO05",
+      "lockCredits": 20,
+      "kind": "pve",
+      "streakAfter": 4,
+      "expectedIncome": 7,
+      "expectedCredits": 27
+    }
+  ],
+  "supersededBy": "slice-v0.3.json and docs/13-pokemon-identity-and-arena-revision.md"
+}

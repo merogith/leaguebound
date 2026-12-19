@@ -1,0 +1,32 @@
+{
+  "name": "leaguebound",
+  "version": "0.6.0-alpha.3",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/runtime-stamp.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/runtime-stamp.mjs && tsc --noEmit && vite build && node scripts/stamp-build.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node scripts/runtime-stamp.mjs && tsx --test tests/*.test.ts",
+    "test:browser": "tsx tests/browser.integration.mjs",
+    "verify:journey": "node scripts/runtime-stamp.mjs && tsx scripts/verify-fresh-journey.ts",
+    "check:tools": "tsc --noEmit -p tsconfig.tools.json"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.8.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.7.2",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/three": "0.180.0",
+    "playwright": "1.64.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vite": "7.1.12"
+  }
+}

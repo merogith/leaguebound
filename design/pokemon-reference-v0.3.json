@@ -1,0 +1,3498 @@
+{
+  "status": "reference-data-not-a-game",
+  "retrieved": "2026-10-23",
+  "repositoryCommit": "2bf639e5572812a67d2b94903fdcb9d095f5aeb2",
+  "sources": {
+    "pokemon": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/pokemon.csv",
+      "sha256": "16c81c33188b0eac403aa2f759fcbe9e42c611f722d263f5b5a6a5bff9f8ce6b"
+    },
+    "pokemon_stats": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/pokemon_stats.csv",
+      "sha256": "fa2c44263a3706468682fefc3e0b3c4f5487fe9febed7d4ebcd6939c34b16aa8"
+    },
+    "pokemon_types": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/pokemon_types.csv",
+      "sha256": "f1fc4bfd657a034ea3bf6972423b10276424aa068577b304a78a08996425ba05"
+    },
+    "pokemon_abilities": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/pokemon_abilities.csv",
+      "sha256": "4a79ee53d386a8ad3a89657483ddfd31594e05a5d52400fe131e5e4dfd7ec04a"
+    },
+    "abilities": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/abilities.csv",
+      "sha256": "74c3588ad48e08e54ff01f432899a4028c3e91508bbd53201df85e1f6b9e9ef3"
+    },
+    "moves": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/moves.csv",
+      "sha256": "8aafd37bf78f19471495c05b201545180f50f0a08a2a2a844d69f9837dd39ac9"
+    },
+    "types": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/types.csv",
+      "sha256": "37f039c8d722f47d51ba1c5c5ecf9b7007235b1a9a1af2827645c777b70307c8"
+    },
+    "type_efficacy": {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/2bf639e5572812a67d2b94903fdcb9d095f5aeb2/data/v2/csv/type_efficacy.csv",
+      "sha256": "cdd7de4066680414d0a2433af805f139f425d6350cbf998ecab559a0fe8ff587"
+    }
+  },
+  "statOrder": [
+    "hp",
+    "attack",
+    "defense",
+    "specialAttack",
+    "specialDefense",
+    "speed"
+  ],
+  "species": [
+    {
+      "id": 9,
+      "name": "blastoise",
+      "baseStats": {
+        "hp": 79,
+        "attack": 83,
+        "defense": 100,
+        "specialAttack": 85,
+        "specialDefense": 105,
+        "speed": 78
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "torrent",
+          "hidden": false
+        },
+        {
+          "id": "rain-dish",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "bulbasaur",
+      "baseStats": {
+        "hp": 45,
+        "attack": 49,
+        "defense": 49,
+        "specialAttack": 65,
+        "specialDefense": 65,
+        "speed": 45
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "overgrow",
+          "hidden": false
+        },
+        {
+          "id": "chlorophyll",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "charizard",
+      "baseStats": {
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "specialAttack": 109,
+        "specialDefense": 85,
+        "speed": 100
+      },
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "abilities": [
+        {
+          "id": "blaze",
+          "hidden": false
+        },
+        {
+          "id": "solar-power",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 10034,
+      "name": "charizard-mega-x",
+      "baseStats": {
+        "hp": 78,
+        "attack": 130,
+        "defense": 111,
+        "specialAttack": 130,
+        "specialDefense": 85,
+        "speed": 100
+      },
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "abilities": [
+        {
+          "id": "tough-claws",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "charmander",
+      "baseStats": {
+        "hp": 39,
+        "attack": 52,
+        "defense": 43,
+        "specialAttack": 60,
+        "specialDefense": 50,
+        "speed": 65
+      },
+      "types": [
+        "fire"
+      ],
+      "abilities": [
+        {
+          "id": "blaze",
+          "hidden": false
+        },
+        {
+          "id": "solar-power",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "charmeleon",
+      "baseStats": {
+        "hp": 58,
+        "attack": 64,
+        "defense": 58,
+        "specialAttack": 80,
+        "specialDefense": 65,
+        "speed": 80
+      },
+      "types": [
+        "fire"
+      ],
+      "abilities": [
+        {
+          "id": "blaze",
+          "hidden": false
+        },
+        {
+          "id": "solar-power",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "name": "eevee",
+      "baseStats": {
+        "hp": 55,
+        "attack": 55,
+        "defense": 50,
+        "specialAttack": 45,
+        "specialDefense": 65,
+        "speed": 55
+      },
+      "types": [
+        "normal"
+      ],
+      "abilities": [
+        {
+          "id": "run-away",
+          "hidden": false
+        },
+        {
+          "id": "adaptability",
+          "hidden": false
+        },
+        {
+          "id": "anticipation",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "name": "flareon",
+      "baseStats": {
+        "hp": 65,
+        "attack": 130,
+        "defense": 60,
+        "specialAttack": 95,
+        "specialDefense": 110,
+        "speed": 65
+      },
+      "types": [
+        "fire"
+      ],
+      "abilities": [
+        {
+          "id": "flash-fire",
+          "hidden": false
+        },
+        {
+          "id": "guts",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "geodude",
+      "baseStats": {
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "specialAttack": 30,
+        "specialDefense": 30,
+        "speed": 20
+      },
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        {
+          "id": "rock-head",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "sand-veil",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "gloom",
+      "baseStats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 70,
+        "specialAttack": 85,
+        "specialDefense": 75,
+        "speed": 40
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "chlorophyll",
+          "hidden": false
+        },
+        {
+          "id": "stench",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "golem",
+      "baseStats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 130,
+        "specialAttack": 55,
+        "specialDefense": 65,
+        "speed": 45
+      },
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        {
+          "id": "rock-head",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "sand-veil",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "graveler",
+      "baseStats": {
+        "hp": 55,
+        "attack": 95,
+        "defense": 115,
+        "specialAttack": 45,
+        "specialDefense": 45,
+        "speed": 35
+      },
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "abilities": [
+        {
+          "id": "rock-head",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "sand-veil",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ivysaur",
+      "baseStats": {
+        "hp": 60,
+        "attack": 62,
+        "defense": 63,
+        "specialAttack": 80,
+        "specialDefense": 80,
+        "speed": 60
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "overgrow",
+          "hidden": false
+        },
+        {
+          "id": "chlorophyll",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "name": "jolteon",
+      "baseStats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 110,
+        "specialDefense": 95,
+        "speed": 130
+      },
+      "types": [
+        "electric"
+      ],
+      "abilities": [
+        {
+          "id": "volt-absorb",
+          "hidden": false
+        },
+        {
+          "id": "quick-feet",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "machamp",
+      "baseStats": {
+        "hp": 90,
+        "attack": 130,
+        "defense": 80,
+        "specialAttack": 65,
+        "specialDefense": 85,
+        "speed": 55
+      },
+      "types": [
+        "fighting"
+      ],
+      "abilities": [
+        {
+          "id": "guts",
+          "hidden": false
+        },
+        {
+          "id": "no-guard",
+          "hidden": false
+        },
+        {
+          "id": "steadfast",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "machoke",
+      "baseStats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 70,
+        "specialAttack": 50,
+        "specialDefense": 60,
+        "speed": 45
+      },
+      "types": [
+        "fighting"
+      ],
+      "abilities": [
+        {
+          "id": "guts",
+          "hidden": false
+        },
+        {
+          "id": "no-guard",
+          "hidden": false
+        },
+        {
+          "id": "steadfast",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "machop",
+      "baseStats": {
+        "hp": 70,
+        "attack": 80,
+        "defense": 50,
+        "specialAttack": 35,
+        "specialDefense": 35,
+        "speed": 35
+      },
+      "types": [
+        "fighting"
+      ],
+      "abilities": [
+        {
+          "id": "guts",
+          "hidden": false
+        },
+        {
+          "id": "no-guard",
+          "hidden": false
+        },
+        {
+          "id": "steadfast",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "magnemite",
+      "baseStats": {
+        "hp": 25,
+        "attack": 35,
+        "defense": 70,
+        "specialAttack": 95,
+        "specialDefense": 55,
+        "speed": 45
+      },
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "abilities": [
+        {
+          "id": "magnet-pull",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "analytic",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "magneton",
+      "baseStats": {
+        "hp": 50,
+        "attack": 60,
+        "defense": 95,
+        "specialAttack": 120,
+        "specialDefense": 70,
+        "speed": 70
+      },
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "abilities": [
+        {
+          "id": "magnet-pull",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "analytic",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 462,
+      "name": "magnezone",
+      "baseStats": {
+        "hp": 70,
+        "attack": 70,
+        "defense": 115,
+        "specialAttack": 130,
+        "specialDefense": 90,
+        "speed": 60
+      },
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "abilities": [
+        {
+          "id": "magnet-pull",
+          "hidden": false
+        },
+        {
+          "id": "sturdy",
+          "hidden": false
+        },
+        {
+          "id": "analytic",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "ninetales",
+      "baseStats": {
+        "hp": 73,
+        "attack": 76,
+        "defense": 75,
+        "specialAttack": 81,
+        "specialDefense": 100,
+        "speed": 100
+      },
+      "types": [
+        "fire"
+      ],
+      "abilities": [
+        {
+          "id": "flash-fire",
+          "hidden": false
+        },
+        {
+          "id": "drought",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "oddish",
+      "baseStats": {
+        "hp": 45,
+        "attack": 50,
+        "defense": 55,
+        "specialAttack": 75,
+        "specialDefense": 65,
+        "speed": 30
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "chlorophyll",
+          "hidden": false
+        },
+        {
+          "id": "run-away",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "pikachu",
+      "baseStats": {
+        "hp": 35,
+        "attack": 55,
+        "defense": 40,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 90
+      },
+      "types": [
+        "electric"
+      ],
+      "abilities": [
+        {
+          "id": "static",
+          "hidden": false
+        },
+        {
+          "id": "lightning-rod",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "poliwag",
+      "baseStats": {
+        "hp": 40,
+        "attack": 50,
+        "defense": 40,
+        "specialAttack": 40,
+        "specialDefense": 40,
+        "speed": 90
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "water-absorb",
+          "hidden": false
+        },
+        {
+          "id": "damp",
+          "hidden": false
+        },
+        {
+          "id": "swift-swim",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "poliwhirl",
+      "baseStats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 65,
+        "specialAttack": 50,
+        "specialDefense": 50,
+        "speed": 90
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "water-absorb",
+          "hidden": false
+        },
+        {
+          "id": "damp",
+          "hidden": false
+        },
+        {
+          "id": "swift-swim",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "poliwrath",
+      "baseStats": {
+        "hp": 90,
+        "attack": 95,
+        "defense": 95,
+        "specialAttack": 70,
+        "specialDefense": 90,
+        "speed": 70
+      },
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "abilities": [
+        {
+          "id": "water-absorb",
+          "hidden": false
+        },
+        {
+          "id": "damp",
+          "hidden": false
+        },
+        {
+          "id": "swift-swim",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "raichu",
+      "baseStats": {
+        "hp": 60,
+        "attack": 90,
+        "defense": 55,
+        "specialAttack": 90,
+        "specialDefense": 80,
+        "speed": 110
+      },
+      "types": [
+        "electric"
+      ],
+      "abilities": [
+        {
+          "id": "static",
+          "hidden": false
+        },
+        {
+          "id": "lightning-rod",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "name": "snorlax",
+      "baseStats": {
+        "hp": 160,
+        "attack": 110,
+        "defense": 65,
+        "specialAttack": 65,
+        "specialDefense": 110,
+        "speed": 30
+      },
+      "types": [
+        "normal"
+      ],
+      "abilities": [
+        {
+          "id": "immunity",
+          "hidden": false
+        },
+        {
+          "id": "thick-fat",
+          "hidden": false
+        },
+        {
+          "id": "gluttony",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "squirtle",
+      "baseStats": {
+        "hp": 44,
+        "attack": 48,
+        "defense": 65,
+        "specialAttack": 50,
+        "specialDefense": 64,
+        "speed": 43
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "torrent",
+          "hidden": false
+        },
+        {
+          "id": "rain-dish",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "name": "vaporeon",
+      "baseStats": {
+        "hp": 130,
+        "attack": 65,
+        "defense": 60,
+        "specialAttack": 110,
+        "specialDefense": 95,
+        "speed": 65
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "water-absorb",
+          "hidden": false
+        },
+        {
+          "id": "hydration",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "venusaur",
+      "baseStats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 83,
+        "specialAttack": 100,
+        "specialDefense": 100,
+        "speed": 80
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "overgrow",
+          "hidden": false
+        },
+        {
+          "id": "chlorophyll",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "vileplume",
+      "baseStats": {
+        "hp": 75,
+        "attack": 80,
+        "defense": 85,
+        "specialAttack": 110,
+        "specialDefense": 90,
+        "speed": 50
+      },
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "abilities": [
+        {
+          "id": "chlorophyll",
+          "hidden": false
+        },
+        {
+          "id": "effect-spore",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "vulpix",
+      "baseStats": {
+        "hp": 38,
+        "attack": 41,
+        "defense": 40,
+        "specialAttack": 50,
+        "specialDefense": 65,
+        "speed": 65
+      },
+      "types": [
+        "fire"
+      ],
+      "abilities": [
+        {
+          "id": "flash-fire",
+          "hidden": false
+        },
+        {
+          "id": "drought",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "wartortle",
+      "baseStats": {
+        "hp": 59,
+        "attack": 63,
+        "defense": 80,
+        "specialAttack": 65,
+        "specialDefense": 80,
+        "speed": 58
+      },
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "id": "torrent",
+          "hidden": false
+        },
+        {
+          "id": "rain-dish",
+          "hidden": true
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": 71,
+      "name": "absorb",
+      "type": "grass",
+      "category": "special",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 34,
+      "name": "body-slam",
+      "type": "normal",
+      "category": "physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 280,
+      "name": "brick-break",
+      "type": "fighting",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 61,
+      "name": "bubble-beam",
+      "type": "water",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 435,
+      "name": "discharge",
+      "type": "electric",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 337,
+      "name": "dragon-claw",
+      "type": "dragon",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 52,
+      "name": "ember",
+      "type": "fire",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 424,
+      "name": "fire-fang",
+      "type": "fire",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 95,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 53,
+      "name": "flamethrower",
+      "type": "fire",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 394,
+      "name": "flare-blitz",
+      "type": "fire",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 56,
+      "name": "hydro-pump",
+      "type": "water",
+      "category": "special",
+      "power": 110,
+      "accuracy": 80,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 73,
+      "name": "leech-seed",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 72,
+      "name": "mega-drain",
+      "type": "grass",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 98,
+      "name": "quick-attack",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "priority": 1,
+      "effectChance": null
+    },
+    {
+      "id": 240,
+      "name": "rain-dance",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 157,
+      "name": "rock-slide",
+      "type": "rock",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 249,
+      "name": "rock-smash",
+      "type": "fighting",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 50
+    },
+    {
+      "id": 88,
+      "name": "rock-throw",
+      "type": "rock",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 241,
+      "name": "sunny-day",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 129,
+      "name": "swift",
+      "type": "normal",
+      "category": "special",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 33,
+      "name": "tackle",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 84,
+      "name": "thunder-shock",
+      "type": "electric",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 85,
+      "name": "thunderbolt",
+      "type": "electric",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 22,
+      "name": "vine-whip",
+      "type": "grass",
+      "category": "physical",
+      "power": 45,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 55,
+      "name": "water-gun",
+      "type": "water",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 352,
+      "name": "water-pulse",
+      "type": "water",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": 20
+    },
+    {
+      "id": 261,
+      "name": "will-o-wisp",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    }
+  ],
+  "typeEffectivenessPercent": {
+    "normal": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 50,
+      "bug": 100,
+      "ghost": 0,
+      "steel": 50,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 100
+    },
+    "fighting": {
+      "normal": 200,
+      "fighting": 100,
+      "flying": 50,
+      "poison": 50,
+      "ground": 100,
+      "rock": 200,
+      "bug": 50,
+      "ghost": 0,
+      "steel": 200,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 50,
+      "ice": 200,
+      "dragon": 100,
+      "dark": 200,
+      "fairy": 50
+    },
+    "flying": {
+      "normal": 100,
+      "fighting": 200,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 50,
+      "bug": 200,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 100,
+      "water": 100,
+      "grass": 200,
+      "electric": 50,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 100
+    },
+    "poison": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 50,
+      "ground": 50,
+      "rock": 50,
+      "bug": 100,
+      "ghost": 50,
+      "steel": 0,
+      "fire": 100,
+      "water": 100,
+      "grass": 200,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 200
+    },
+    "ground": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 0,
+      "poison": 200,
+      "ground": 100,
+      "rock": 200,
+      "bug": 50,
+      "ghost": 100,
+      "steel": 200,
+      "fire": 200,
+      "water": 100,
+      "grass": 50,
+      "electric": 200,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 100
+    },
+    "rock": {
+      "normal": 100,
+      "fighting": 50,
+      "flying": 200,
+      "poison": 100,
+      "ground": 50,
+      "rock": 100,
+      "bug": 200,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 200,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 200,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 100
+    },
+    "bug": {
+      "normal": 100,
+      "fighting": 50,
+      "flying": 50,
+      "poison": 50,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 50,
+      "steel": 50,
+      "fire": 50,
+      "water": 100,
+      "grass": 200,
+      "electric": 100,
+      "psychic": 200,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 200,
+      "fairy": 50
+    },
+    "ghost": {
+      "normal": 0,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 200,
+      "steel": 100,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 200,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 50,
+      "fairy": 100
+    },
+    "steel": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 200,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 50,
+      "water": 50,
+      "grass": 100,
+      "electric": 50,
+      "psychic": 100,
+      "ice": 200,
+      "dragon": 100,
+      "dark": 100,
+      "fairy": 200
+    },
+    "fire": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 50,
+      "bug": 200,
+      "ghost": 100,
+      "steel": 200,
+      "fire": 50,
+      "water": 50,
+      "grass": 200,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 200,
+      "dragon": 50,
+      "dark": 100,
+      "fairy": 100
+    },
+    "water": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 200,
+      "rock": 200,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 100,
+      "fire": 200,
+      "water": 50,
+      "grass": 50,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 50,
+      "dark": 100,
+      "fairy": 100
+    },
+    "grass": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 50,
+      "poison": 50,
+      "ground": 200,
+      "rock": 200,
+      "bug": 50,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 50,
+      "water": 200,
+      "grass": 50,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 50,
+      "dark": 100,
+      "fairy": 100
+    },
+    "electric": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 200,
+      "poison": 100,
+      "ground": 0,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 100,
+      "fire": 100,
+      "water": 200,
+      "grass": 50,
+      "electric": 50,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 50,
+      "dark": 100,
+      "fairy": 100
+    },
+    "psychic": {
+      "normal": 100,
+      "fighting": 200,
+      "flying": 100,
+      "poison": 200,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 50,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 0,
+      "fairy": 100
+    },
+    "ice": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 200,
+      "poison": 100,
+      "ground": 200,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 50,
+      "water": 50,
+      "grass": 200,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 50,
+      "dragon": 200,
+      "dark": 100,
+      "fairy": 100
+    },
+    "dragon": {
+      "normal": 100,
+      "fighting": 100,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 200,
+      "dark": 100,
+      "fairy": 0
+    },
+    "dark": {
+      "normal": 100,
+      "fighting": 50,
+      "flying": 100,
+      "poison": 100,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 200,
+      "steel": 100,
+      "fire": 100,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 200,
+      "ice": 100,
+      "dragon": 100,
+      "dark": 50,
+      "fairy": 50
+    },
+    "fairy": {
+      "normal": 100,
+      "fighting": 200,
+      "flying": 100,
+      "poison": 50,
+      "ground": 100,
+      "rock": 100,
+      "bug": 100,
+      "ghost": 100,
+      "steel": 50,
+      "fire": 50,
+      "water": 100,
+      "grass": 100,
+      "electric": 100,
+      "psychic": 100,
+      "ice": 100,
+      "dragon": 200,
+      "dark": 200,
+      "fairy": 100
+    }
+  },
+  "learnsetEvidence": [
+    {
+      "species": "blastoise",
+      "url": "https://pokeapi.co/api/v2/pokemon/blastoise/",
+      "moves": {
+        "hydro-pump": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-pulse": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "bulbasaur",
+      "url": "https://pokeapi.co/api/v2/pokemon/bulbasaur/",
+      "moves": {
+        "leech-seed": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "vine-whip": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "charizard",
+      "url": "https://pokeapi.co/api/v2/pokemon/charizard/",
+      "moves": {
+        "ember": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "flamethrower": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "charizard-mega-x",
+      "url": "https://pokeapi.co/api/v2/pokemon/charizard-mega-x/",
+      "moves": {
+        "dragon-claw": [
+          "champions",
+          "omega-ruby-alpha-sapphire",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "flare-blitz": [
+          "champions",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ]
+      }
+    },
+    {
+      "species": "charmander",
+      "url": "https://pokeapi.co/api/v2/pokemon/charmander/",
+      "moves": {
+        "ember": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "flamethrower": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "charmeleon",
+      "url": "https://pokeapi.co/api/v2/pokemon/charmeleon/",
+      "moves": {
+        "ember": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "flamethrower": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "eevee",
+      "url": "https://pokeapi.co/api/v2/pokemon/eevee/",
+      "moves": {
+        "quick-attack": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "swift": [
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "crystal",
+          "emerald",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "flareon",
+      "url": "https://pokeapi.co/api/v2/pokemon/flareon/",
+      "moves": {
+        "fire-fang": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "flamethrower": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "geodude",
+      "url": "https://pokeapi.co/api/v2/pokemon/geodude/",
+      "moves": {
+        "rock-slide": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rock-throw": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "gloom",
+      "url": "https://pokeapi.co/api/v2/pokemon/gloom/",
+      "moves": {
+        "absorb": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "mega-drain": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "golem",
+      "url": "https://pokeapi.co/api/v2/pokemon/golem/",
+      "moves": {
+        "rock-slide": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rock-throw": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "graveler",
+      "url": "https://pokeapi.co/api/v2/pokemon/graveler/",
+      "moves": {
+        "rock-slide": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rock-throw": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "ivysaur",
+      "url": "https://pokeapi.co/api/v2/pokemon/ivysaur/",
+      "moves": {
+        "leech-seed": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "vine-whip": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "jolteon",
+      "url": "https://pokeapi.co/api/v2/pokemon/jolteon/",
+      "moves": {
+        "discharge": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "machamp",
+      "url": "https://pokeapi.co/api/v2/pokemon/machamp/",
+      "moves": {
+        "brick-break": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "rock-smash": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "machoke",
+      "url": "https://pokeapi.co/api/v2/pokemon/machoke/",
+      "moves": {
+        "brick-break": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "rock-smash": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "machop",
+      "url": "https://pokeapi.co/api/v2/pokemon/machop/",
+      "moves": {
+        "brick-break": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "rock-smash": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "magnemite",
+      "url": "https://pokeapi.co/api/v2/pokemon/magnemite/",
+      "moves": {
+        "discharge": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "magneton",
+      "url": "https://pokeapi.co/api/v2/pokemon/magneton/",
+      "moves": {
+        "discharge": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "magnezone",
+      "url": "https://pokeapi.co/api/v2/pokemon/magnezone/",
+      "moves": {
+        "discharge": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ],
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ]
+      }
+    },
+    {
+      "species": "ninetales",
+      "url": "https://pokeapi.co/api/v2/pokemon/ninetales/",
+      "moves": {
+        "ember": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "sword-shield",
+          "xd",
+          "yellow"
+        ],
+        "sunny-day": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "will-o-wisp": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y"
+        ]
+      }
+    },
+    {
+      "species": "oddish",
+      "url": "https://pokeapi.co/api/v2/pokemon/oddish/",
+      "moves": {
+        "absorb": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "mega-drain": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "pikachu",
+      "url": "https://pokeapi.co/api/v2/pokemon/pikachu/",
+      "moves": {
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "thunderbolt": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "poliwag",
+      "url": "https://pokeapi.co/api/v2/pokemon/poliwag/",
+      "moves": {
+        "bubble-beam": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rain-dance": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "poliwhirl",
+      "url": "https://pokeapi.co/api/v2/pokemon/poliwhirl/",
+      "moves": {
+        "bubble-beam": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rain-dance": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "poliwrath",
+      "url": "https://pokeapi.co/api/v2/pokemon/poliwrath/",
+      "moves": {
+        "bubble-beam": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "diamond-pearl",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "yellow"
+        ],
+        "rain-dance": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "water-gun": [
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "lets-go-pikachu-lets-go-eevee",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sword-shield",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "raichu",
+      "url": "https://pokeapi.co/api/v2/pokemon/raichu/",
+      "moves": {
+        "thunder-shock": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "thunderbolt": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "snorlax",
+      "url": "https://pokeapi.co/api/v2/pokemon/snorlax/",
+      "moves": {
+        "body-slam": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "tackle": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "squirtle",
+      "url": "https://pokeapi.co/api/v2/pokemon/squirtle/",
+      "moves": {
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-pulse": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "vaporeon",
+      "url": "https://pokeapi.co/api/v2/pokemon/vaporeon/",
+      "moves": {
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-pulse": [
+          "black-2-white-2",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "venusaur",
+      "url": "https://pokeapi.co/api/v2/pokemon/venusaur/",
+      "moves": {
+        "leech-seed": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "champions",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "vine-whip": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "vileplume",
+      "url": "https://pokeapi.co/api/v2/pokemon/vileplume/",
+      "moves": {
+        "absorb": [
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "lets-go-pikachu-lets-go-eevee",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sword-shield",
+          "xd"
+        ],
+        "mega-drain": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "species": "vulpix",
+      "url": "https://pokeapi.co/api/v2/pokemon/vulpix/",
+      "moves": {
+        "ember": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "legends-arceus",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "sunny-day": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ],
+        "will-o-wisp": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    },
+    {
+      "species": "wartortle",
+      "url": "https://pokeapi.co/api/v2/pokemon/wartortle/",
+      "moves": {
+        "tackle": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-gun": [
+          "black-2-white-2",
+          "black-white",
+          "blue-japan",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "crystal",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "gold-silver",
+          "heartgold-soulsilver",
+          "lets-go-pikachu-lets-go-eevee",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "red-blue",
+          "red-green-japan",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd",
+          "yellow"
+        ],
+        "water-pulse": [
+          "black-2-white-2",
+          "black-white",
+          "brilliant-diamond-shining-pearl",
+          "colosseum",
+          "diamond-pearl",
+          "emerald",
+          "firered-leafgreen",
+          "heartgold-soulsilver",
+          "omega-ruby-alpha-sapphire",
+          "platinum",
+          "ruby-sapphire",
+          "scarlet-violet",
+          "sun-moon",
+          "sword-shield",
+          "ultra-sun-ultra-moon",
+          "x-y",
+          "xd"
+        ]
+      }
+    }
+  ]
+}
