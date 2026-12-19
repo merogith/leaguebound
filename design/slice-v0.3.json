@@ -1,0 +1,1666 @@
+{
+  "version": "0.3.0-design",
+  "status": "proposed-unimplemented-unbalanced",
+  "supersedes": [
+    "slice-v0.2.json numeric stats, move/passive kits, Mega percentages, and generic damage model"
+  ],
+  "referenceFile": "pokemon-reference-v0.3.json",
+  "referenceCommit": "2bf639e5572812a67d2b94903fdcb9d095f5aeb2",
+  "statPolicy": {
+    "rankLevels": [
+      35,
+      50,
+      65
+    ],
+    "iv": 31,
+    "ev": 0,
+    "nature": "neutral",
+    "battleHpMultiplier": 4,
+    "tickHz": 20,
+    "repeatInterval": "max(12, ceil(4000 / (50 + battleSpeed)))",
+    "defaultMoveTicks": 8
+  },
+  "families": [
+    {
+      "id": "bulbasaur",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Support",
+      "ranks": [
+        {
+          "species": "bulbasaur",
+          "level": 35,
+          "baseStats": {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45
+          },
+          "battleStats": {
+            "hp": 348,
+            "attack": 50,
+            "defense": 50,
+            "specialAttack": 61,
+            "specialDefense": 61,
+            "speed": 47
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "overgrow",
+          "repeatMove": "vine-whip",
+          "signatureMove": "leech-seed",
+          "repeatIntervalTicks": 42,
+          "rank": 1
+        },
+        {
+          "species": "ivysaur",
+          "level": 50,
+          "baseStats": {
+            "hp": 60,
+            "attack": 62,
+            "defense": 63,
+            "specialAttack": 80,
+            "specialDefense": 80,
+            "speed": 60
+          },
+          "battleStats": {
+            "hp": 540,
+            "attack": 82,
+            "defense": 83,
+            "specialAttack": 100,
+            "specialDefense": 100,
+            "speed": 80
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "overgrow",
+          "repeatMove": "vine-whip",
+          "signatureMove": "leech-seed",
+          "repeatIntervalTicks": 31,
+          "rank": 2
+        },
+        {
+          "species": "venusaur",
+          "level": 65,
+          "baseStats": {
+            "hp": 80,
+            "attack": 82,
+            "defense": 83,
+            "specialAttack": 100,
+            "specialDefense": 100,
+            "speed": 80
+          },
+          "battleStats": {
+            "hp": 796,
+            "attack": 131,
+            "defense": 133,
+            "specialAttack": 155,
+            "specialDefense": 155,
+            "speed": 129
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "overgrow",
+          "repeatMove": "vine-whip",
+          "signatureMove": "leech-seed",
+          "repeatIntervalTicks": 23,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "charmander",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Striker",
+      "ranks": [
+        {
+          "species": "charmander",
+          "level": 35,
+          "baseStats": {
+            "hp": 39,
+            "attack": 52,
+            "defense": 43,
+            "specialAttack": 60,
+            "specialDefense": 50,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 332,
+            "attack": 52,
+            "defense": 45,
+            "specialAttack": 57,
+            "specialDefense": 50,
+            "speed": 61
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "blaze",
+          "repeatMove": "ember",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 37,
+          "rank": 1
+        },
+        {
+          "species": "charmeleon",
+          "level": 50,
+          "baseStats": {
+            "hp": 58,
+            "attack": 64,
+            "defense": 58,
+            "specialAttack": 80,
+            "specialDefense": 65,
+            "speed": 80
+          },
+          "battleStats": {
+            "hp": 532,
+            "attack": 84,
+            "defense": 78,
+            "specialAttack": 100,
+            "specialDefense": 85,
+            "speed": 100
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "blaze",
+          "repeatMove": "ember",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 27,
+          "rank": 2
+        },
+        {
+          "species": "charizard",
+          "level": 65,
+          "baseStats": {
+            "hp": 78,
+            "attack": 84,
+            "defense": 78,
+            "specialAttack": 109,
+            "specialDefense": 85,
+            "speed": 100
+          },
+          "battleStats": {
+            "hp": 784,
+            "attack": 134,
+            "defense": 126,
+            "specialAttack": 166,
+            "specialDefense": 135,
+            "speed": 155
+          },
+          "types": [
+            "fire",
+            "flying"
+          ],
+          "ability": "blaze",
+          "repeatMove": "ember",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 20,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "squirtle",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Guardian",
+      "ranks": [
+        {
+          "species": "squirtle",
+          "level": 35,
+          "baseStats": {
+            "hp": 44,
+            "attack": 48,
+            "defense": 65,
+            "specialAttack": 50,
+            "specialDefense": 64,
+            "speed": 43
+          },
+          "battleStats": {
+            "hp": 344,
+            "attack": 49,
+            "defense": 61,
+            "specialAttack": 50,
+            "specialDefense": 60,
+            "speed": 45
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "torrent",
+          "repeatMove": "water-gun",
+          "signatureMove": "water-pulse",
+          "repeatIntervalTicks": 43,
+          "rank": 1
+        },
+        {
+          "species": "wartortle",
+          "level": 50,
+          "baseStats": {
+            "hp": 59,
+            "attack": 63,
+            "defense": 80,
+            "specialAttack": 65,
+            "specialDefense": 80,
+            "speed": 58
+          },
+          "battleStats": {
+            "hp": 536,
+            "attack": 83,
+            "defense": 100,
+            "specialAttack": 85,
+            "specialDefense": 100,
+            "speed": 78
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "torrent",
+          "repeatMove": "water-gun",
+          "signatureMove": "water-pulse",
+          "repeatIntervalTicks": 32,
+          "rank": 2
+        },
+        {
+          "species": "blastoise",
+          "level": 65,
+          "baseStats": {
+            "hp": 79,
+            "attack": 83,
+            "defense": 100,
+            "specialAttack": 85,
+            "specialDefense": 105,
+            "speed": 78
+          },
+          "battleStats": {
+            "hp": 788,
+            "attack": 133,
+            "defense": 155,
+            "specialAttack": 135,
+            "specialDefense": 161,
+            "speed": 126
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "torrent",
+          "repeatMove": "water-gun",
+          "signatureMove": "hydro-pump",
+          "repeatIntervalTicks": 23,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "pikachu",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Striker",
+      "ranks": [
+        {
+          "species": "pikachu",
+          "level": 35,
+          "baseStats": {
+            "hp": 35,
+            "attack": 55,
+            "defense": 40,
+            "specialAttack": 50,
+            "specialDefense": 50,
+            "speed": 90
+          },
+          "battleStats": {
+            "hp": 320,
+            "attack": 54,
+            "defense": 43,
+            "specialAttack": 50,
+            "specialDefense": 50,
+            "speed": 78
+          },
+          "types": [
+            "electric"
+          ],
+          "ability": "static",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "thunderbolt",
+          "repeatIntervalTicks": 32,
+          "rank": 1
+        },
+        {
+          "species": "raichu",
+          "level": 50,
+          "baseStats": {
+            "hp": 60,
+            "attack": 90,
+            "defense": 55,
+            "specialAttack": 90,
+            "specialDefense": 80,
+            "speed": 110
+          },
+          "battleStats": {
+            "hp": 540,
+            "attack": 110,
+            "defense": 75,
+            "specialAttack": 110,
+            "specialDefense": 100,
+            "speed": 130
+          },
+          "types": [
+            "electric"
+          ],
+          "ability": "static",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "thunderbolt",
+          "repeatIntervalTicks": 23,
+          "rank": 2
+        },
+        {
+          "species": "raichu",
+          "level": 65,
+          "baseStats": {
+            "hp": 60,
+            "attack": 90,
+            "defense": 55,
+            "specialAttack": 90,
+            "specialDefense": 80,
+            "speed": 110
+          },
+          "battleStats": {
+            "hp": 692,
+            "attack": 142,
+            "defense": 96,
+            "specialAttack": 142,
+            "specialDefense": 129,
+            "speed": 168
+          },
+          "types": [
+            "electric"
+          ],
+          "ability": "static",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "thunderbolt",
+          "repeatIntervalTicks": 19,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "oddish",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Support",
+      "ranks": [
+        {
+          "species": "oddish",
+          "level": 35,
+          "baseStats": {
+            "hp": 45,
+            "attack": 50,
+            "defense": 55,
+            "specialAttack": 75,
+            "specialDefense": 65,
+            "speed": 30
+          },
+          "battleStats": {
+            "hp": 348,
+            "attack": 50,
+            "defense": 54,
+            "specialAttack": 68,
+            "specialDefense": 61,
+            "speed": 36
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "chlorophyll",
+          "repeatMove": "absorb",
+          "signatureMove": "mega-drain",
+          "repeatIntervalTicks": 47,
+          "rank": 1
+        },
+        {
+          "species": "gloom",
+          "level": 50,
+          "baseStats": {
+            "hp": 60,
+            "attack": 65,
+            "defense": 70,
+            "specialAttack": 85,
+            "specialDefense": 75,
+            "speed": 40
+          },
+          "battleStats": {
+            "hp": 540,
+            "attack": 85,
+            "defense": 90,
+            "specialAttack": 105,
+            "specialDefense": 95,
+            "speed": 60
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "chlorophyll",
+          "repeatMove": "absorb",
+          "signatureMove": "mega-drain",
+          "repeatIntervalTicks": 37,
+          "rank": 2
+        },
+        {
+          "species": "vileplume",
+          "level": 65,
+          "baseStats": {
+            "hp": 75,
+            "attack": 80,
+            "defense": 85,
+            "specialAttack": 110,
+            "specialDefense": 90,
+            "speed": 50
+          },
+          "battleStats": {
+            "hp": 768,
+            "attack": 129,
+            "defense": 135,
+            "specialAttack": 168,
+            "specialDefense": 142,
+            "speed": 90
+          },
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "ability": "chlorophyll",
+          "repeatMove": "absorb",
+          "signatureMove": "mega-drain",
+          "repeatIntervalTicks": 29,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "poliwag",
+      "cost": 1,
+      "stock": 30,
+      "tacticalRole": "Striker",
+      "ranks": [
+        {
+          "species": "poliwag",
+          "level": 35,
+          "baseStats": {
+            "hp": 40,
+            "attack": 50,
+            "defense": 40,
+            "specialAttack": 40,
+            "specialDefense": 40,
+            "speed": 90
+          },
+          "battleStats": {
+            "hp": 332,
+            "attack": 50,
+            "defense": 43,
+            "specialAttack": 43,
+            "specialDefense": 43,
+            "speed": 78
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "water-absorb",
+          "repeatMove": "water-gun",
+          "signatureMove": "bubble-beam",
+          "repeatIntervalTicks": 32,
+          "rank": 1
+        },
+        {
+          "species": "poliwhirl",
+          "level": 50,
+          "baseStats": {
+            "hp": 65,
+            "attack": 65,
+            "defense": 65,
+            "specialAttack": 50,
+            "specialDefense": 50,
+            "speed": 90
+          },
+          "battleStats": {
+            "hp": 560,
+            "attack": 85,
+            "defense": 85,
+            "specialAttack": 70,
+            "specialDefense": 70,
+            "speed": 110
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "water-absorb",
+          "repeatMove": "water-gun",
+          "signatureMove": "bubble-beam",
+          "repeatIntervalTicks": 25,
+          "rank": 2
+        },
+        {
+          "species": "poliwrath",
+          "level": 65,
+          "baseStats": {
+            "hp": 90,
+            "attack": 95,
+            "defense": 95,
+            "specialAttack": 70,
+            "specialDefense": 90,
+            "speed": 70
+          },
+          "battleStats": {
+            "hp": 848,
+            "attack": 148,
+            "defense": 148,
+            "specialAttack": 116,
+            "specialDefense": 142,
+            "speed": 116
+          },
+          "types": [
+            "water",
+            "fighting"
+          ],
+          "ability": "water-absorb",
+          "repeatMove": "water-gun",
+          "signatureMove": "bubble-beam",
+          "repeatIntervalTicks": 25,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "vulpix",
+      "cost": 2,
+      "stock": 25,
+      "tacticalRole": "Striker",
+      "ranks": [
+        {
+          "species": "vulpix",
+          "level": 35,
+          "baseStats": {
+            "hp": 38,
+            "attack": 41,
+            "defense": 40,
+            "specialAttack": 50,
+            "specialDefense": 65,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 328,
+            "attack": 44,
+            "defense": 43,
+            "specialAttack": 50,
+            "specialDefense": 61,
+            "speed": 61
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "ember",
+          "signatureMove": "will-o-wisp",
+          "repeatIntervalTicks": 37,
+          "rank": 1
+        },
+        {
+          "species": "ninetales",
+          "level": 50,
+          "baseStats": {
+            "hp": 73,
+            "attack": 76,
+            "defense": 75,
+            "specialAttack": 81,
+            "specialDefense": 100,
+            "speed": 100
+          },
+          "battleStats": {
+            "hp": 592,
+            "attack": 96,
+            "defense": 95,
+            "specialAttack": 101,
+            "specialDefense": 120,
+            "speed": 120
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "ember",
+          "signatureMove": "will-o-wisp",
+          "repeatIntervalTicks": 24,
+          "rank": 2
+        },
+        {
+          "species": "ninetales",
+          "level": 65,
+          "baseStats": {
+            "hp": 73,
+            "attack": 76,
+            "defense": 75,
+            "specialAttack": 81,
+            "specialDefense": 100,
+            "speed": 100
+          },
+          "battleStats": {
+            "hp": 760,
+            "attack": 123,
+            "defense": 122,
+            "specialAttack": 130,
+            "specialDefense": 155,
+            "speed": 155
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "ember",
+          "signatureMove": "will-o-wisp",
+          "repeatIntervalTicks": 20,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "magnemite",
+      "cost": 2,
+      "stock": 25,
+      "tacticalRole": "Guardian",
+      "ranks": [
+        {
+          "species": "magnemite",
+          "level": 35,
+          "baseStats": {
+            "hp": 25,
+            "attack": 35,
+            "defense": 70,
+            "specialAttack": 95,
+            "specialDefense": 55,
+            "speed": 45
+          },
+          "battleStats": {
+            "hp": 292,
+            "attack": 40,
+            "defense": 64,
+            "specialAttack": 82,
+            "specialDefense": 54,
+            "speed": 47
+          },
+          "types": [
+            "electric",
+            "steel"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "discharge",
+          "repeatIntervalTicks": 42,
+          "rank": 1
+        },
+        {
+          "species": "magneton",
+          "level": 50,
+          "baseStats": {
+            "hp": 50,
+            "attack": 60,
+            "defense": 95,
+            "specialAttack": 120,
+            "specialDefense": 70,
+            "speed": 70
+          },
+          "battleStats": {
+            "hp": 500,
+            "attack": 80,
+            "defense": 115,
+            "specialAttack": 140,
+            "specialDefense": 90,
+            "speed": 90
+          },
+          "types": [
+            "electric",
+            "steel"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "discharge",
+          "repeatIntervalTicks": 29,
+          "rank": 2
+        },
+        {
+          "species": "magnezone",
+          "level": 65,
+          "baseStats": {
+            "hp": 70,
+            "attack": 70,
+            "defense": 115,
+            "specialAttack": 130,
+            "specialDefense": 90,
+            "speed": 60
+          },
+          "battleStats": {
+            "hp": 744,
+            "attack": 116,
+            "defense": 174,
+            "specialAttack": 194,
+            "specialDefense": 142,
+            "speed": 103
+          },
+          "types": [
+            "electric",
+            "steel"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "discharge",
+          "repeatIntervalTicks": 27,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "geodude",
+      "cost": 2,
+      "stock": 25,
+      "tacticalRole": "Guardian",
+      "ranks": [
+        {
+          "species": "geodude",
+          "level": 35,
+          "baseStats": {
+            "hp": 40,
+            "attack": 80,
+            "defense": 100,
+            "specialAttack": 30,
+            "specialDefense": 30,
+            "speed": 20
+          },
+          "battleStats": {
+            "hp": 332,
+            "attack": 71,
+            "defense": 85,
+            "specialAttack": 36,
+            "specialDefense": 36,
+            "speed": 29
+          },
+          "types": [
+            "rock",
+            "ground"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "rock-throw",
+          "signatureMove": "rock-slide",
+          "repeatIntervalTicks": 51,
+          "rank": 1
+        },
+        {
+          "species": "graveler",
+          "level": 50,
+          "baseStats": {
+            "hp": 55,
+            "attack": 95,
+            "defense": 115,
+            "specialAttack": 45,
+            "specialDefense": 45,
+            "speed": 35
+          },
+          "battleStats": {
+            "hp": 520,
+            "attack": 115,
+            "defense": 135,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 55
+          },
+          "types": [
+            "rock",
+            "ground"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "rock-throw",
+          "signatureMove": "rock-slide",
+          "repeatIntervalTicks": 39,
+          "rank": 2
+        },
+        {
+          "species": "golem",
+          "level": 65,
+          "baseStats": {
+            "hp": 80,
+            "attack": 120,
+            "defense": 130,
+            "specialAttack": 55,
+            "specialDefense": 65,
+            "speed": 45
+          },
+          "battleStats": {
+            "hp": 796,
+            "attack": 181,
+            "defense": 194,
+            "specialAttack": 96,
+            "specialDefense": 109,
+            "speed": 83
+          },
+          "types": [
+            "rock",
+            "ground"
+          ],
+          "ability": "sturdy",
+          "repeatMove": "rock-throw",
+          "signatureMove": "rock-slide",
+          "repeatIntervalTicks": 31,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "machop",
+      "cost": 3,
+      "stock": 18,
+      "tacticalRole": "Striker",
+      "ranks": [
+        {
+          "species": "machop",
+          "level": 35,
+          "baseStats": {
+            "hp": 70,
+            "attack": 80,
+            "defense": 50,
+            "specialAttack": 35,
+            "specialDefense": 35,
+            "speed": 35
+          },
+          "battleStats": {
+            "hp": 416,
+            "attack": 71,
+            "defense": 50,
+            "specialAttack": 40,
+            "specialDefense": 40,
+            "speed": 40
+          },
+          "types": [
+            "fighting"
+          ],
+          "ability": "guts",
+          "repeatMove": "rock-smash",
+          "signatureMove": "brick-break",
+          "repeatIntervalTicks": 45,
+          "rank": 1
+        },
+        {
+          "species": "machoke",
+          "level": 50,
+          "baseStats": {
+            "hp": 80,
+            "attack": 100,
+            "defense": 70,
+            "specialAttack": 50,
+            "specialDefense": 60,
+            "speed": 45
+          },
+          "battleStats": {
+            "hp": 620,
+            "attack": 120,
+            "defense": 90,
+            "specialAttack": 70,
+            "specialDefense": 80,
+            "speed": 65
+          },
+          "types": [
+            "fighting"
+          ],
+          "ability": "guts",
+          "repeatMove": "rock-smash",
+          "signatureMove": "brick-break",
+          "repeatIntervalTicks": 35,
+          "rank": 2
+        },
+        {
+          "species": "machamp",
+          "level": 65,
+          "baseStats": {
+            "hp": 90,
+            "attack": 130,
+            "defense": 80,
+            "specialAttack": 65,
+            "specialDefense": 85,
+            "speed": 55
+          },
+          "battleStats": {
+            "hp": 848,
+            "attack": 194,
+            "defense": 129,
+            "specialAttack": 109,
+            "specialDefense": 135,
+            "speed": 96
+          },
+          "types": [
+            "fighting"
+          ],
+          "ability": "guts",
+          "repeatMove": "rock-smash",
+          "signatureMove": "brick-break",
+          "repeatIntervalTicks": 28,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "eevee",
+      "cost": 3,
+      "stock": 18,
+      "tacticalRole": "Support",
+      "ranks": [
+        {
+          "species": "eevee",
+          "level": 35,
+          "baseStats": {
+            "hp": 55,
+            "attack": 55,
+            "defense": 50,
+            "specialAttack": 45,
+            "specialDefense": 65,
+            "speed": 55
+          },
+          "battleStats": {
+            "hp": 376,
+            "attack": 54,
+            "defense": 50,
+            "specialAttack": 47,
+            "specialDefense": 61,
+            "speed": 54
+          },
+          "types": [
+            "normal"
+          ],
+          "ability": "adaptability",
+          "repeatMove": "quick-attack",
+          "signatureMove": "swift",
+          "repeatIntervalTicks": 39,
+          "rank": 1
+        },
+        {
+          "species": "flareon",
+          "level": 50,
+          "baseStats": {
+            "hp": 65,
+            "attack": 130,
+            "defense": 60,
+            "specialAttack": 95,
+            "specialDefense": 110,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 560,
+            "attack": 150,
+            "defense": 80,
+            "specialAttack": 115,
+            "specialDefense": 130,
+            "speed": 85
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "fire-fang",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 30,
+          "rank": 2
+        },
+        {
+          "species": "flareon",
+          "level": 65,
+          "baseStats": {
+            "hp": 65,
+            "attack": 130,
+            "defense": 60,
+            "specialAttack": 95,
+            "specialDefense": 110,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 716,
+            "attack": 194,
+            "defense": 103,
+            "specialAttack": 148,
+            "specialDefense": 168,
+            "speed": 109
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "fire-fang",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 26,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "snorlax",
+      "cost": 4,
+      "stock": 12,
+      "tacticalRole": "Guardian",
+      "ranks": [
+        {
+          "species": "snorlax",
+          "level": 35,
+          "baseStats": {
+            "hp": 160,
+            "attack": 110,
+            "defense": 65,
+            "specialAttack": 65,
+            "specialDefense": 110,
+            "speed": 30
+          },
+          "battleStats": {
+            "hp": 668,
+            "attack": 92,
+            "defense": 61,
+            "specialAttack": 61,
+            "specialDefense": 92,
+            "speed": 36
+          },
+          "types": [
+            "normal"
+          ],
+          "ability": "thick-fat",
+          "repeatMove": "tackle",
+          "signatureMove": "body-slam",
+          "repeatIntervalTicks": 47,
+          "rank": 1
+        },
+        {
+          "species": "snorlax",
+          "level": 50,
+          "baseStats": {
+            "hp": 160,
+            "attack": 110,
+            "defense": 65,
+            "specialAttack": 65,
+            "specialDefense": 110,
+            "speed": 30
+          },
+          "battleStats": {
+            "hp": 940,
+            "attack": 130,
+            "defense": 85,
+            "specialAttack": 85,
+            "specialDefense": 130,
+            "speed": 50
+          },
+          "types": [
+            "normal"
+          ],
+          "ability": "thick-fat",
+          "repeatMove": "tackle",
+          "signatureMove": "body-slam",
+          "repeatIntervalTicks": 40,
+          "rank": 2
+        },
+        {
+          "species": "snorlax",
+          "level": 65,
+          "baseStats": {
+            "hp": 160,
+            "attack": 110,
+            "defense": 65,
+            "specialAttack": 65,
+            "specialDefense": 110,
+            "speed": 30
+          },
+          "battleStats": {
+            "hp": 1212,
+            "attack": 168,
+            "defense": 109,
+            "specialAttack": 109,
+            "specialDefense": 168,
+            "speed": 64
+          },
+          "types": [
+            "normal"
+          ],
+          "ability": "thick-fat",
+          "repeatMove": "tackle",
+          "signatureMove": "body-slam",
+          "repeatIntervalTicks": 36,
+          "rank": 3
+        }
+      ]
+    }
+  ],
+  "eeveeBranches": [
+    {
+      "species": "flareon",
+      "ranks": [
+        {
+          "species": "flareon",
+          "level": 50,
+          "baseStats": {
+            "hp": 65,
+            "attack": 130,
+            "defense": 60,
+            "specialAttack": 95,
+            "specialDefense": 110,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 560,
+            "attack": 150,
+            "defense": 80,
+            "specialAttack": 115,
+            "specialDefense": 130,
+            "speed": 85
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "fire-fang",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 30
+        },
+        {
+          "species": "flareon",
+          "level": 65,
+          "baseStats": {
+            "hp": 65,
+            "attack": 130,
+            "defense": 60,
+            "specialAttack": 95,
+            "specialDefense": 110,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 716,
+            "attack": 194,
+            "defense": 103,
+            "specialAttack": 148,
+            "specialDefense": 168,
+            "speed": 109
+          },
+          "types": [
+            "fire"
+          ],
+          "ability": "flash-fire",
+          "repeatMove": "fire-fang",
+          "signatureMove": "flamethrower",
+          "repeatIntervalTicks": 26
+        }
+      ]
+    },
+    {
+      "species": "vaporeon",
+      "ranks": [
+        {
+          "species": "vaporeon",
+          "level": 50,
+          "baseStats": {
+            "hp": 130,
+            "attack": 65,
+            "defense": 60,
+            "specialAttack": 110,
+            "specialDefense": 95,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 820,
+            "attack": 85,
+            "defense": 80,
+            "specialAttack": 130,
+            "specialDefense": 115,
+            "speed": 85
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "water-absorb",
+          "repeatMove": "water-gun",
+          "signatureMove": "water-pulse",
+          "repeatIntervalTicks": 30
+        },
+        {
+          "species": "vaporeon",
+          "level": 65,
+          "baseStats": {
+            "hp": 130,
+            "attack": 65,
+            "defense": 60,
+            "specialAttack": 110,
+            "specialDefense": 95,
+            "speed": 65
+          },
+          "battleStats": {
+            "hp": 1056,
+            "attack": 109,
+            "defense": 103,
+            "specialAttack": 168,
+            "specialDefense": 148,
+            "speed": 109
+          },
+          "types": [
+            "water"
+          ],
+          "ability": "water-absorb",
+          "repeatMove": "water-gun",
+          "signatureMove": "water-pulse",
+          "repeatIntervalTicks": 26
+        }
+      ]
+    },
+    {
+      "species": "jolteon",
+      "ranks": [
+        {
+          "species": "jolteon",
+          "level": 50,
+          "baseStats": {
+            "hp": 65,
+            "attack": 65,
+            "defense": 60,
+            "specialAttack": 110,
+            "specialDefense": 95,
+            "speed": 130
+          },
+          "battleStats": {
+            "hp": 560,
+            "attack": 85,
+            "defense": 80,
+            "specialAttack": 130,
+            "specialDefense": 115,
+            "speed": 150
+          },
+          "types": [
+            "electric"
+          ],
+          "ability": "volt-absorb",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "discharge",
+          "repeatIntervalTicks": 20
+        },
+        {
+          "species": "jolteon",
+          "level": 65,
+          "baseStats": {
+            "hp": 65,
+            "attack": 65,
+            "defense": 60,
+            "specialAttack": 110,
+            "specialDefense": 95,
+            "speed": 130
+          },
+          "battleStats": {
+            "hp": 716,
+            "attack": 109,
+            "defense": 103,
+            "specialAttack": 168,
+            "specialDefense": 148,
+            "speed": 194
+          },
+          "types": [
+            "electric"
+          ],
+          "ability": "volt-absorb",
+          "repeatMove": "thunder-shock",
+          "signatureMove": "discharge",
+          "repeatIntervalTicks": 17
+        }
+      ]
+    }
+  ],
+  "mega": {
+    "species": "charizard-mega-x",
+    "level": 65,
+    "baseStats": {
+      "hp": 78,
+      "attack": 130,
+      "defense": 111,
+      "specialAttack": 130,
+      "specialDefense": 85,
+      "speed": 100
+    },
+    "battleStats": {
+      "hp": 784,
+      "attack": 194,
+      "defense": 169,
+      "specialAttack": 194,
+      "specialDefense": 135,
+      "speed": 155
+    },
+    "types": [
+      "fire",
+      "dragon"
+    ],
+    "ability": "tough-claws",
+    "repeatMove": "dragon-claw",
+    "signatureMove": "flare-blitz",
+    "repeatIntervalTicks": 20,
+    "eligibleSpecies": "charizard",
+    "requiredRank": 3,
+    "movePolicy": "Explicit Mega loadout preview; replace the active two-move loadout for this combat only.",
+    "revertsAfterCombat": true
+  },
+  "typePolicy": {
+    "chart": "referenceFile.typeEffectivenessPercent",
+    "ordinaryStabPercent": 150,
+    "adaptabilityStabPercent": 200,
+    "immunities": true,
+    "randomDamageRoll": false
+  },
+  "moves": [
+    {
+      "id": 71,
+      "name": "absorb",
+      "type": "grass",
+      "category": "special",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 34,
+      "name": "body-slam",
+      "type": "normal",
+      "category": "physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 280,
+      "name": "brick-break",
+      "type": "fighting",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 61,
+      "name": "bubble-beam",
+      "type": "water",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 435,
+      "name": "discharge",
+      "type": "electric",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 337,
+      "name": "dragon-claw",
+      "type": "dragon",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 52,
+      "name": "ember",
+      "type": "fire",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 424,
+      "name": "fire-fang",
+      "type": "fire",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 95,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 53,
+      "name": "flamethrower",
+      "type": "fire",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 394,
+      "name": "flare-blitz",
+      "type": "fire",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 56,
+      "name": "hydro-pump",
+      "type": "water",
+      "category": "special",
+      "power": 110,
+      "accuracy": 80,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 73,
+      "name": "leech-seed",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 72,
+      "name": "mega-drain",
+      "type": "grass",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 98,
+      "name": "quick-attack",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "priority": 1,
+      "effectChance": null
+    },
+    {
+      "id": 240,
+      "name": "rain-dance",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 157,
+      "name": "rock-slide",
+      "type": "rock",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 90,
+      "pp": 10,
+      "priority": 0,
+      "effectChance": 30
+    },
+    {
+      "id": 249,
+      "name": "rock-smash",
+      "type": "fighting",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 50
+    },
+    {
+      "id": 88,
+      "name": "rock-throw",
+      "type": "rock",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 241,
+      "name": "sunny-day",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 129,
+      "name": "swift",
+      "type": "normal",
+      "category": "special",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 33,
+      "name": "tackle",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 84,
+      "name": "thunder-shock",
+      "type": "electric",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 85,
+      "name": "thunderbolt",
+      "type": "electric",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": 10
+    },
+    {
+      "id": 22,
+      "name": "vine-whip",
+      "type": "grass",
+      "category": "physical",
+      "power": 45,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 55,
+      "name": "water-gun",
+      "type": "water",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25,
+      "priority": 0,
+      "effectChance": null
+    },
+    {
+      "id": 352,
+      "name": "water-pulse",
+      "type": "water",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20,
+      "priority": 0,
+      "effectChance": 20
+    },
+    {
+      "id": 261,
+      "name": "will-o-wisp",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15,
+      "priority": 0,
+      "effectChance": null
+    }
+  ],
+  "remainingSpecifications": [
+    "Exact per-move range, footprint, energy and windup sheets",
+    "Status/weather/item interaction fixtures",
+    "Version-group preset compilation and learnset compatibility",
+    "New battle and economy balance validation"
+  ]
+}

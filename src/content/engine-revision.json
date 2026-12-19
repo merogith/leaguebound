@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "engineHash": "edccb05644d8c9b750810048158444f606fa2119515290acd98682ee486b779b",
+  "files": {
+    "src/battle.ts": "80b590f367173bba817a08b20ab6756d14eaee66f615e6348c1872ef687c24dc",
+    "src/combat/ability-adapters.ts": "e256cdfed2466e24222f7db38fdf5f4aeab164ee3db27db50a7e6939aba5e481",
+    "src/combat/expanded-rules.ts": "552c77be325be4f2555243f369ea485af616e4e2158b09156a458d9e081ed435",
+    "src/combat/field-abilities.ts": "ce2d39cfc3d2d34ea8f0d711d5d98fe2996c0f552c85b1cdbafff290a320a83d",
+    "src/combat/league-abilities.ts": "06b5d36021d3d92abd269de9a89c190e79090b5bda083d4594e292185e6578ca",
+    "src/combat/pacing.ts": "c884eb3546392e01ea09701f250b2db779746aee953eada915817788e74c93be",
+    "src/combat/powers.ts": "b3ff3a660cfe31baafb99c8152df34fa27ed69ea550337e60d72d28482a89ef6",
+    "src/combat/summons.ts": "d3466be08ecff8192097589574c47137671f036d24bf615f8cb48212ee0eacc3",
+    "src/content/national-data.json": "d1c929e675682be36f66f5fa4d68159b6b41bbe58821e02ecba8e70009570fc3",
+    "src/content/registry.ts": "445ad5830d89a7ffed243e22e2405a342e7fe9dac232912ba56b52fcd6d8c684",
+    "src/data.ts": "193fdde8d70807a790e235abe9c476d6487d5c5feb734c2cff0214237d4738a2",
+    "src/journey/campaign.ts": "c9c5aae3d7640a247002d338f5b17f934000302f63b20030293c2582788bd8a9",
+    "src/league-job.ts": "ec584fa363375441df406cbd378fd367ae583993d10404ab9b36f164a11f9d78",
+    "src/league/bots.ts": "3227b9381814d7563ded9c2383e7f9ba961b57818d340eb6f5f90c3780927e71",
+    "src/league/encounters.ts": "8ce70b5fb3d98e1178042f8830b1cabdabf68413edb420ed0d6c2720b432ffe9",
+    "src/league/rewards.ts": "4a9d099d09d0c99263e24d9f7c6c2881af8493b99b4514a370d2a76eaa85916e",
+    "src/league/tactics.ts": "5767487a5d1c910811dd07d380cd82edeea5d91569845a97a2d2f3e3d51212bd",
+    "src/match.ts": "1249648a58ee9f63d851f764aa3aee5d0c3bc6fbc79aceb80744b9ff485cb502",
+    "src/preparation/formation.ts": "71329ac1226eb12ac263bc60f6584ba4cb268ed54b2331f8bac927975e98aba4"
+  }
+}

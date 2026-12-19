@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src",
+    "tests",
+    "scripts/capture-recovery.ts",
+    "scripts/verify-fresh-journey.ts",
+    "scripts/simulate-recovery.ts",
+    "scripts/analyze-recovery.ts",
+    "scripts/investigate-summit.ts",
+    "scripts/experience-balance.ts",
+    "scripts/verify-enabled-content.ts",
+    "scripts/build-implementation-coverage.ts"
+  ]
+}

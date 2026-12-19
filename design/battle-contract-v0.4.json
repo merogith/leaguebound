@@ -1,0 +1,942 @@
+{
+  "version": "0.4.0-design",
+  "status": "specified-not-implemented",
+  "authoritativeProse": "docs/15-battle-contract-v0.4.md",
+  "unitData": "slice-v0.3.json",
+  "referenceData": "pokemon-reference-v0.3.json",
+  "tickHz": 20,
+  "board": [
+    8,
+    8
+  ],
+  "time": {
+    "overtimeTick": 500,
+    "stopBeforeTick": 700,
+    "directAndResidualOvertimeFactor": [
+      3,
+      2
+    ],
+    "healingOvertimeFactor": [
+      1,
+      2
+    ]
+  },
+  "action": {
+    "initialEnergy": 10,
+    "periodicEnergy": 5,
+    "periodTicks": 20,
+    "repeatDamageEnergy": 10,
+    "minimumSignatureStartGapTicks": 20,
+    "stepTicks": 8
+  },
+  "moves": [
+    {
+      "id": "vine-whip",
+      "reference": {
+        "id": 22,
+        "name": "vine-whip",
+        "type": "grass",
+        "category": "physical",
+        "power": 45,
+        "accuracy": 100,
+        "pp": 25,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 2,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "ember",
+      "reference": {
+        "id": 52,
+        "name": "ember",
+        "type": "fire",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 25,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": false,
+      "role": "repeat",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "water-gun",
+      "reference": {
+        "id": 55,
+        "name": "water-gun",
+        "type": "water",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 25,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "repeat",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "thunder-shock",
+      "reference": {
+        "id": 84,
+        "name": "thunder-shock",
+        "type": "electric",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 30,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": false,
+      "role": "repeat",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "absorb",
+      "reference": {
+        "id": 71,
+        "name": "absorb",
+        "type": "grass",
+        "category": "special",
+        "power": 20,
+        "accuracy": 100,
+        "pp": 25,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "repeat",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "rock-throw",
+      "reference": {
+        "id": 88,
+        "name": "rock-throw",
+        "type": "rock",
+        "category": "physical",
+        "power": 50,
+        "accuracy": 90,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "repeat",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 5,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "rock-smash",
+      "reference": {
+        "id": 249,
+        "name": "rock-smash",
+        "type": "fighting",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 50
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "quick-attack",
+      "reference": {
+        "id": 98,
+        "name": "quick-attack",
+        "type": "normal",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 30,
+        "priority": 1,
+        "effectChance": null
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 2,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "tackle",
+      "reference": {
+        "id": 33,
+        "name": "tackle",
+        "type": "normal",
+        "category": "physical",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 35,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "fire-fang",
+      "reference": {
+        "id": 424,
+        "name": "fire-fang",
+        "type": "fire",
+        "category": "physical",
+        "power": 65,
+        "accuracy": 95,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "dragon-claw",
+      "reference": {
+        "id": 337,
+        "name": "dragon-claw",
+        "type": "dragon",
+        "category": "physical",
+        "power": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": true,
+      "role": "repeat",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 4,
+      "energyCost": 0,
+      "recoveryTicks": 2,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "leech-seed",
+      "reference": {
+        "id": 73,
+        "name": "leech-seed",
+        "type": "grass",
+        "category": "status",
+        "power": null,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "flamethrower",
+      "reference": {
+        "id": 53,
+        "name": "flamethrower",
+        "type": "fire",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 10,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "water-pulse",
+      "reference": {
+        "id": 352,
+        "name": "water-pulse",
+        "type": "water",
+        "category": "special",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "effectChance": 20
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "hydro-pump",
+      "reference": {
+        "id": 56,
+        "name": "hydro-pump",
+        "type": "water",
+        "category": "special",
+        "power": 110,
+        "accuracy": 80,
+        "pp": 5,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 4,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 14,
+      "energyCost": 100,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "thunderbolt",
+      "reference": {
+        "id": 85,
+        "name": "thunderbolt",
+        "type": "electric",
+        "category": "special",
+        "power": 90,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "mega-drain",
+      "reference": {
+        "id": 72,
+        "name": "mega-drain",
+        "type": "grass",
+        "category": "special",
+        "power": 40,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "bubble-beam",
+      "reference": {
+        "id": 61,
+        "name": "bubble-beam",
+        "type": "water",
+        "category": "special",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "will-o-wisp",
+      "reference": {
+        "id": 261,
+        "name": "will-o-wisp",
+        "type": "fire",
+        "category": "status",
+        "power": null,
+        "accuracy": 85,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "discharge",
+      "reference": {
+        "id": 435,
+        "name": "discharge",
+        "type": "electric",
+        "category": "special",
+        "power": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 30
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 0,
+      "shape": "self-diamond",
+      "radius": 2,
+      "maxTargets": 5,
+      "windupTicks": 10,
+      "energyCost": 100,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "rock-slide",
+      "reference": {
+        "id": 157,
+        "name": "rock-slide",
+        "type": "rock",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "effectChance": 30
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "target-diamond",
+      "radius": 1,
+      "maxTargets": 3,
+      "windupTicks": 12,
+      "energyCost": 100,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "brick-break",
+      "reference": {
+        "id": 280,
+        "name": "brick-break",
+        "type": "fighting",
+        "category": "physical",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": true,
+      "role": "signature",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 8,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "swift",
+      "reference": {
+        "id": 129,
+        "name": "swift",
+        "type": "normal",
+        "category": "special",
+        "power": 60,
+        "accuracy": null,
+        "pp": 20,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "signature",
+      "range": 3,
+      "shape": "nearest-distinct",
+      "radius": 0,
+      "maxTargets": 2,
+      "windupTicks": 6,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "body-slam",
+      "reference": {
+        "id": 34,
+        "name": "body-slam",
+        "type": "normal",
+        "category": "physical",
+        "power": 85,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 30
+      },
+      "contact": true,
+      "role": "signature",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 10,
+      "energyCost": 100,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "flare-blitz",
+      "reference": {
+        "id": 394,
+        "name": "flare-blitz",
+        "type": "fire",
+        "category": "physical",
+        "power": 120,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "effectChance": 10
+      },
+      "contact": true,
+      "role": "signature",
+      "range": 1,
+      "shape": "single",
+      "radius": 0,
+      "maxTargets": 1,
+      "windupTicks": 12,
+      "energyCost": 100,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "sunny-day",
+      "reference": {
+        "id": 241,
+        "name": "sunny-day",
+        "type": "fire",
+        "category": "status",
+        "power": null,
+        "accuracy": null,
+        "pp": 5,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "optional-signature",
+      "range": null,
+      "shape": "weather",
+      "radius": 0,
+      "maxTargets": 0,
+      "windupTicks": 10,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    },
+    {
+      "id": "rain-dance",
+      "reference": {
+        "id": 240,
+        "name": "rain-dance",
+        "type": "water",
+        "category": "status",
+        "power": null,
+        "accuracy": null,
+        "pp": 5,
+        "priority": 0,
+        "effectChance": null
+      },
+      "contact": false,
+      "role": "optional-signature",
+      "range": null,
+      "shape": "weather",
+      "radius": 0,
+      "maxTargets": 0,
+      "windupTicks": 10,
+      "energyCost": 80,
+      "recoveryTicks": 4,
+      "effectContract": "docs/15-battle-contract-v0.4.md#5-move-adapters"
+    }
+  ],
+  "items": [
+    {
+      "id": "leftovers",
+      "operation": "periodic-heal",
+      "maxHpFraction": [
+        1,
+        16
+      ],
+      "periodTicks": 60
+    },
+    {
+      "id": "sitrus-berry",
+      "operation": "threshold-heal",
+      "thresholdFraction": [
+        1,
+        2
+      ],
+      "maxHpFraction": [
+        1,
+        4
+      ],
+      "charges": 1
+    },
+    {
+      "id": "focus-sash",
+      "operation": "full-hp-direct-batch-survival",
+      "surviveHp": 1,
+      "charges": 1,
+      "priorityAfter": "sturdy"
+    },
+    {
+      "id": "assault-vest",
+      "operation": "stat-modifier",
+      "stat": "specialDefense",
+      "factor": [
+        3,
+        2
+      ],
+      "disableStatusSignature": true
+    },
+    {
+      "id": "rocky-helmet",
+      "operation": "contact-retaliation",
+      "attackerMaxHpFraction": [
+        1,
+        6
+      ],
+      "pairCooldownTicks": 20,
+      "canTriggerOnHolderDeath": true
+    },
+    {
+      "id": "magnet",
+      "operation": "type-move-modifier",
+      "type": "electric",
+      "factor": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "charcoal",
+      "operation": "type-move-modifier",
+      "type": "fire",
+      "factor": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "mystic-water",
+      "operation": "type-move-modifier",
+      "type": "water",
+      "factor": [
+        6,
+        5
+      ]
+    }
+  ],
+  "statuses": {
+    "burn": {
+      "durationTicks": 120,
+      "pulseTicks": 60,
+      "maxHpFraction": [
+        1,
+        16
+      ],
+      "physicalFactor": [
+        1,
+        2
+      ],
+      "immuneTypes": [
+        "fire"
+      ]
+    },
+    "paralysis": {
+      "durationTicks": 80,
+      "speedFactor": [
+        1,
+        2
+      ],
+      "failAttemptChanceBp": 2500,
+      "immuneTypes": [
+        "electric"
+      ]
+    },
+    "confusion": {
+      "durationTicks": 60,
+      "selfHitChanceBp": 3333,
+      "selfHitPower": 40
+    },
+    "flinch": {
+      "durationsTicks": [
+        12,
+        6,
+        3
+      ],
+      "rollingWindowTicks": 100,
+      "interruptsWindup": true
+    },
+    "leech-seed": {
+      "durationTicks": 120,
+      "pulseTicks": 40,
+      "maxHpFraction": [
+        1,
+        8
+      ],
+      "oneOwnerPerTarget": true,
+      "immuneTypes": [
+        "grass"
+      ]
+    },
+    "stat-drop": {
+      "durationTicks": 100,
+      "stageMinimum": -6,
+      "stageMaximum": 6
+    }
+  },
+  "weather": {
+    "durationTicks": 160,
+    "sun": {
+      "fire": [
+        3,
+        2
+      ],
+      "water": [
+        1,
+        2
+      ],
+      "chlorophyllSpeed": [
+        2,
+        1
+      ]
+    },
+    "rain": {
+      "fire": [
+        1,
+        2
+      ],
+      "water": [
+        3,
+        2
+      ]
+    }
+  },
+  "abilityIds": [
+    "adaptability",
+    "blaze",
+    "chlorophyll",
+    "flash-fire",
+    "guts",
+    "overgrow",
+    "static",
+    "sturdy",
+    "thick-fat",
+    "torrent",
+    "tough-claws",
+    "volt-absorb",
+    "water-absorb"
+  ],
+  "familyAllianceTags": {
+    "bulbasaur": [
+      "grass"
+    ],
+    "charmander": [
+      "fire",
+      "striker"
+    ],
+    "squirtle": [
+      "water",
+      "guardian"
+    ],
+    "pikachu": [
+      "electric",
+      "striker"
+    ],
+    "oddish": [
+      "grass"
+    ],
+    "poliwag": [
+      "water",
+      "striker"
+    ],
+    "vulpix": [
+      "fire",
+      "striker"
+    ],
+    "magnemite": [
+      "electric",
+      "guardian"
+    ],
+    "geodude": [
+      "guardian"
+    ],
+    "machop": [
+      "striker"
+    ],
+    "eevee": [],
+    "snorlax": [
+      "guardian"
+    ]
+  },
+  "eeveeBranchAllianceTags": {
+    "flareon": [
+      "fire"
+    ],
+    "vaporeon": [
+      "water"
+    ],
+    "jolteon": [
+      "electric"
+    ]
+  },
+  "allianceThresholds": {
+    "fire": [
+      2
+    ],
+    "water": [
+      2
+    ],
+    "grass": [
+      2
+    ],
+    "electric": [
+      2
+    ],
+    "guardian": [
+      2,
+      4
+    ],
+    "striker": [
+      2,
+      4
+    ]
+  },
+  "notes": [
+    "Timings, shapes and batch semantics are original adaptations.",
+    "Source PP is metadata only; energy is not PP.",
+    "No runtime or animation code is included.",
+    "Branch alliance tags add to the family role; duplicate family instances count once."
+  ]
+}
