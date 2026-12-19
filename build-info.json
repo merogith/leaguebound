@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "app": "leaguebound",
+  "version": "0.6.0-alpha.3",
+  "engineRevision": "edccb05644d8c9b750810048158444f606fa2119515290acd98682ee486b779b",
+  "files": {
+    "index.html": "cfd219c6de66bd09c8233f9de654f012bd19f65096ac93a78e31521e92568aa4",
+    "assets/manifest.json": "9f24da88692e7ff25e37cd42f01867b57dfaf0dc9d173f1465a10d7bd8434e16",
+    "assets/arena-three-DiBNWzIv.js": "12aa43f1eafd2fdd8b7194013b0784ba1028f1a0dd2456bc935b36a8325b4705",
+    "assets/BattleInsights-BefsxzZi.js": "16775de9dc74ff7c2756d8b8630e9a123a799584809f4a0feec728c61ddb3ac2",
+    "assets/CampaignPanel-BGMjYLpK.js": "c3ff176df117d827c34447d6b2dbf69f9ac49fcc0dbcd6254fe5eb8955645032",
+    "assets/catalogue-data-DpcZCwUn.js": "bc05f420e01a97816098439fa75da128c91549789b28aba786e656ac5c553156",
+    "assets/index-B7wPiHQ8.css": "2e7d635661145c0a03d471c7d7c8fd3da820d48a94ae1b3892d5b8a5d607c150",
+    "assets/index-BzYC8eOT.js": "1b63f07199363f142403ed34991b95f5677655ad2ad5d94466443ae3ee90ce84",
+    "assets/national-kits-B2H0x3p6.js": "847a2c222b10c18b010d4ac8f507cfa37389639cffa6eb4f0575d8fd91b864e1",
+    "assets/NationalDex-DoXRpa7L.js": "4eafbcc41f0ec696d128fbc253d0034e57fda42e83de661af0390c2751c92d29",
+    "assets/PlayGuide-Bf2pLJnG.js": "a18134c3362c8a85fb72c064b3452955b260beb50d97a01cb98146dfef877cea",
+    "assets/simulation.worker-D3KxXQMh.js": "637842d1e6bb3c38441c097e0310e3976c70ad3b5a27fa5686dc300edf12f1a4",
+    "assets/standard-data-BaAo4tKe.js": "7bf91c5dacde588847c6ff0ce83efd28ea8752ee8beb2b5565b4449e29c4133e",
+    "assets/TrainingPanel-Ct1EdBkH.js": "899d1a96c71b9b2b81c082732cf983ebaff1633d5b13370db14f566f5e759953",
+    "assets/ui-react-IsLpfBRF.js": "c2cb0ceafefcebcb1ad3177cbc87a9ef816206a08b29ca38c15e2ff715eaf155"
+  }
+}
